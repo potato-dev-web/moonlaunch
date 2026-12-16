@@ -1,0 +1,8 @@
+﻿aiohttp
+python-dotenv
+anthropic
+python-telegram-bot
+Pillow
+solders
+websockets
+zstandard

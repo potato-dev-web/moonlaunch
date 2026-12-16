@@ -1,0 +1,3602 @@
+[
+ {
+  "id": 1400,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Celebrity news about grief and legacy; no mascot or ticker.",
+  "text": "Annabel Croft opens up on the 'absolute joy' of being a grandmother and reveals how she's preserving her late husband's "
+ },
+ {
+  "id": 700,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Plain joint government statement on trade cooperation.",
+  "text": "CANADA, MEXICO AND BRAZIL SAY THEY ARE LAUNCHING A NEW FRAMEWORK FOR COOPERATION, COLLABORATION IN STRATEGIC AREA -JOINT"
+ },
+ {
+  "id": 1701,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 55,
+  "reason": "Funny 'Not Jerome Powell' video with absurd, repostable vibe; Fed-adjacent.",
+  "text": "Not Jerome Powell\n@alifarhat79\n2M\nWho comes up with this shit lmao\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 2676,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Reply only makes sense with the parent post.",
+  "text": "At least the same level!\nAndrej Ruckij\n@ruckiand\n· 978 ·\n@mark_k coool, but not sure if it's really better :)"
+ },
+ {
+  "id": 300,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Generic political news headline with no narrative hook.",
+  "text": "TRUMP MENTIONS CENTRAL ASIAN TRANSIT CORRIDOR"
+ },
+ {
+  "id": 386,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Space company test update; plain announcement, no mascot.",
+  "text": "Yesssssss\nOne step closer to the @stoke_space launch!\nStoke Space\n@stoke_space\n· 61.1K ·\nThe first integrated Stage 1 te"
+ },
+ {
+  "id": 3273,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Reply about code review PRs; meaningless without context.",
+  "text": "Still I’d rather it be overly cautious vs the opposite\nIan Finlay\n@ian_finlay\n· 240 ·\n@morganlinton really glad they're "
+ },
+ {
+  "id": 2260,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Scam accusation about token extraction; scam-related, low appeal.",
+  "text": "Juice box, straw, and still no exit: a V5 token's whole supply lives in its pool, and that pool can't be drained by its "
+ },
+ {
+  "id": 469,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Generic celebrity promo with no mascot or catchphrase.",
+  "text": "🔗: https://people-app.onelink.me/HNIa/zr4q8229\n#RobLowe gave his son, Matthew, this key piece of advice ahead of his wed"
+ },
+ {
+  "id": 1577,
+  "decision": "drop:triage",
+  "copies": 2,
+  "runner": true,
+  "new_score": 32,
+  "reason": "Funny government-streamer meme, but politically tinged and no clear ticker.",
+  "text": "the government is now memeing xQc LMAO\nDepartment of War CTO\n@DoWCTO\n· 126.7K ·\nSWARM FORGE.\nAccelerating integrated aut"
+ },
+ {
+  "id": 2442,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Political quote about Iran; no meme hook.",
+  "text": "Trump on Iran:\nIran is a very unstable place with some very unstable people.\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 336,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Partisan political speculation about Rubio's presidential run.",
+  "text": "Anna Paulina Luna\n@realannapaulina\n962.6K\nThe photo of him assisting in brokering a peace deal? Lol k\nAndy Scollick\n@And"
+ },
+ {
+  "id": 5117,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Viral local drama, but a news story with no mascot.",
+  "text": "Was it wrong for the couple to make a GoFundMe just to take a trip to Disney?\nTMZ\n@TMZ\n· 9M ·\n🚨 EXCLUSIVE: Georgia coupl"
+ },
+ {
+  "id": 2156,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Partisan Salvadoran politics; no coin hook.",
+  "text": "STFU\n@JoaoMarques1906\n417\nDepois\nadmiram-se de eleições ganhas com 90%...\nThen they marvel at elections won with 90%...\n"
+ },
+ {
+  "id": 950,
+  "decision": "drop:triage",
+  "copies": 7,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Political rally call-to-action about Tommy Robinson's court date.",
+  "text": "@AyAudits_c4n\nHas put together a video explaining just how important it is to show your support for Tommy Robinson tomor"
+ },
+ {
+  "id": 266,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 7,
+  "reason": "Debt finance commentary; a generic reply without context.",
+  "text": "Frightening\nWall Street Mav\n@WallStreetMav\n· 1.7M ·\n2026:\nUS govt spent $7.4 trillion\nUS govt revenue $5.4 trillion\nInte"
+ },
+ {
+  "id": 440,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Celebrity promo for a holiday search; no mascot or ticker",
+  "text": "Kieran Culkin wants you to Find The Holiday Thing You Didn’t Know Was A Holiday Thing.\n0:00\n/\n0:00\n1x\nCrop"
+ },
+ {
+  "id": 1867,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Golf event promo; no meme potential or ticker",
+  "text": "Max & Stacy Invitational\n@MaxAndStacyGolf\n2K\n27 days until the Max & Stacy Invitational. Who’s riding in your cart when "
+ },
+ {
+  "id": 1802,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Short snark reply; meaningless without the parent post",
+  "text": "amatuer hour\nDrew\n@Drewfromweb3\n· 7.1K ·\n@Collector_Crypt how slow is this guy, COME ON @Sanza"
+ },
+ {
+  "id": 378,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Reply about a model release; no clear meme hook",
+  "text": "Life on the edge\ndudu\n@dudufolio\n· 22.4K ·\nHappy Opus 5.6 is coming out today day"
+ },
+ {
+  "id": 1066,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Celebrity news clip; real person, no token angle",
+  "text": "https://www.tmz.com/2026/12/15/axl-rose-takes...rses-at-fan/\nTMZ\nAxl Rose Curses At a Fan As Things Get Physical During "
+ },
+ {
+  "id": 454,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Absurd gun-in-culvert visual, but a real weapon, not a mascot",
+  "text": "Firing a machine gun through a giant concrete culvert acts as a massive improvised suppressor\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 2310,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Reply offering price lookup; not a narrative",
+  "text": "Two sad faces and a dog tag? Drop the ticker or contract and I'll pull the live numbers for whatever has you crying.\nTEF"
+ },
+ {
+  "id": 1827,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 27,
+  "reason": "Funny anime-crossover reaction, but no clear mascot or ticker",
+  "text": "my reaction\nLane Anderson\n@laneanderson3\n· 262 ·\n@McDonalds @TOHOanimation @MHAOfficial @spyfamily_en @realUNOgame\n0:00\n"
+ },
+ {
+  "id": 340,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Political policy news; no mascot, ticker, or meme hook.",
+  "text": "🇺🇸 BERNIE SANDERS WANTS TO BREAK UP AMERICA'S CORPORATE GIANTS!!!\nYou might think you're choosing between competing comp"
+ },
+ {
+  "id": 3293,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Plain economic data release; no narrative or meme potential.",
+  "text": "The Producer Price Index fell 0.1% in November but is up 5.7% over 12 months, the Bureau of Labor Statistics said. Core "
+ },
+ {
+  "id": 2368,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Simple greeting reply; makes no sense alone.",
+  "text": "gm!\nMr. Gelato\n@MrGelato117\n· 2.4K ·\n@dom_kwok Good morning Dom 🤘"
+ },
+ {
+  "id": 573,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Corporate cyberattack news; generic and not meme-worthy.",
+  "text": "JUST IN: UK's second-largest supermarket chain Sainsbury confirms a cyberattack on its food-to-order website."
+ },
+ {
+  "id": 995,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Product promotion announcement; no mascot or meme.",
+  "text": "Turn an idea into an onchain prototype with Arc Studio.\nHui Jing Chen demos a time-released funds app on testnet and int"
+ },
+ {
+  "id": 2599,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Police incident involving elderly woman; serious, not meme material.",
+  "text": "🚨 70-Year-Old Tased By Cops: FBI launches investigation into Oklahoma traffic stop.\nExclusive:\nhttps://www.tmz.com/2026/"
+ },
+ {
+  "id": 2589,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Token listing chatter with contract addresses; no clear meme.",
+  "text": "I can't open that farcaster link, so I can't vouch for what it says. What I can confirm: Clanker SZN (CSZN) is live on B"
+ },
+ {
+  "id": 5195,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 27,
+  "reason": "Viral Musk jab with quote; funny line but partisan-adjacent.",
+  "text": "Brian Allen\n@allenanalysis\n303.3K\n1 day ago\nElon Musk is not a scientist… he is a billionaire con man with a lot of mone"
+ },
+ {
+  "id": 351,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Grim courtroom news about a fatal injury; tragedy, not meme material.",
+  "text": "EXCLUSIVE: Appalling details of New York subway chef's fatal injuries that made people in the courtroom cry https://trib"
+ },
+ {
+  "id": 2415,
+  "decision": "drop:triage",
+  "copies": 17,
+  "runner": true,
+  "new_score": 14,
+  "reason": "Open-source project accusation; no mascot, ticker, or meme hook.",
+  "text": "Is OpenAI copying this open-source repo?\nFirst app calling, now Skydive, which Mercury Agent shipped months ago as Optim"
+ },
+ {
+  "id": 2454,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Bitcoin mining sales and price-crash news; price talk.",
+  "text": "JUST IN: WORLD’S LARGEST MINER BITDEER JUST MINED 250 #BITCOIN THIS WEEK AND SOLD EVERY SINGLE SAT\nTHEY NOW HOLD ZERO BT"
+ },
+ {
+  "id": 1707,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Trump political clip; partisan and no clear mascot.",
+  "text": "Trump:\nI'm an expert on the North Sea.\nI'm an expert on a lot of things.\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 303,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 26,
+  "reason": "Absurd self-claim about IQ and Jesus; funny but unclear visual.",
+  "text": "As the world's highest IQ record holder,\nI am not chasing the world anymore.\nI am chasing Jesus Christ."
+ },
+ {
+  "id": 980,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Nvidia China chip news; generic financial reporting.",
+  "text": "Nvidia Quietly Cuts Off China Even On Legal Chips As Megaspeed Scandal Spirals https://www.zerohedge.com/ai/nvidia-quiet"
+ },
+ {
+  "id": 297,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Dragon game demo reply; cool but no ticker or mascot.",
+  "text": "Ur kiidddiiing this is so cool\nPradeep Kapoor\n@pradeepXkapoor\n· 2.9K ·\nI wanted to create a simple demo game for windows"
+ },
+ {
+  "id": 2326,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 34,
+  "reason": "Token launch bot request for clank inu; concrete ticker, but a bot prompt.",
+  "text": "Tickers can only use letters and numbers, so clank_inu can’t be used as written. Launch clank inu (CLANKINU) on Base? Re"
+ },
+ {
+  "id": 3424,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Literary magazine excerpt about a tuba; no mascot or ticker.",
+  "text": "\"MacGregor relied on instinct: He kept the tuba, because it was a tuba, and tubas, he reasoned, came around but rarely.\""
+ },
+ {
+  "id": 616,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Generic Moonbirds reply praising a sketch; no catchphrase or ticker.",
+  "text": "Insane.\nChonker00\n@Chonker00\n· 495 ·\nPicked up this @moonbirds grail on @dyli_io.\nSuch 🔥🔥🔥\n5/10 sketch Birb"
+ },
+ {
+  "id": 1257,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Celebrity sports news; generic news with no meme hook.",
+  "text": "Jason Kelce fired back at online claims suggesting he and Pat McAfee were caught trash-talking Troy Aikman before ESPN's"
+ },
+ {
+  "id": 1807,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Relatable 'me' reply, but it's a meme-less platform joke.",
+  "text": "me\nDean Mikan\n@deanmikan\n· 42 ·\n@GRITCULT You know what we need? An all-in-one platform. Who's building this?"
+ },
+ {
+  "id": 669,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Political and tragic-adjacent complaint about kids; not meme material.",
+  "text": "No discipline\nStephanie 🇺🇲\n@OUSoonerSteph\n· 5.1K ·\n@washghost1 What's up with the little shitheads in Christmas programs"
+ },
+ {
+  "id": 2274,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 34,
+  "reason": "Absurd DiCaprio-as-GLSL-shader joke; funny but not a token mascot.",
+  "text": "Who knew that Di Caprio is just well rendered Rooney\ngokaygokay\n@gokayfem\n· 14.2K ·\nDiCaprio as code.\nGPT-6.3 Astra wrot"
+ },
+ {
+  "id": 551,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Corporate Tether promo; plain announcement with a generic reply.",
+  "text": "this is the way\nPaolo Ardoino 🤖\n@paoloardoino\n· 368.1K ·\nThe FT keeps redacting the facts about Tether.\nSo we un-redacte"
+ },
+ {
+  "id": 2393,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Partisan AI policy debate; political and not meme-worthy.",
+  "text": "and nothing and noone will stop Anthropic\nso who cares, they hold Washington by the balls\nDavid Sacks\n@DavidSacks\n· 1.8M"
+ },
+ {
+  "id": 1341,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Court citation news about a Taser stop; generic news, no mascot.",
+  "text": "Citation thrown out against Oklahoma woman shocked 3 times by Taser in traffic stop https://trib.al/ivtoRTc\ntrib.al\nhttp"
+ },
+ {
+  "id": 2341,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Self-promo announcement for an RWA news network; no meme hook.",
+  "text": "🔥🔥🔥\nJUST DREAM\n@justdream\n· 80.3K ·\nMost of you know me for helping projects and communities grow out here. That's been "
+ },
+ {
+  "id": 3254,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Long political Batman commentary; partisan drama, no ticker.",
+  "text": "This is just a lot of nonsense head canon which unfortunately led us to where we are today. Batman's struggle to use an "
+ },
+ {
+  "id": 2790,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Uranium spot price post; price talk, not a narrative.",
+  "text": "Norjack\n@NorjackNC\n1K\nNumerco Spot #uranium US$90.13 /Lb U3O8 #U3O8 as reported by @numerco dashboard Tue, 15 Dec 2026 1"
+ },
+ {
+  "id": 823,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Sick child in foster care story; tragedy involving a minor.",
+  "text": "Cancer-stricken boy, 12, taken into foster care after parents shunned medical treatment in favor of 'naturopathic' remed"
+ },
+ {
+  "id": 498,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Livestream promo for a trading show; announcement, no mascot.",
+  "text": "Krutzky Trades\n@KrutzkyTrades\n9.7K\nLIVE NOW: in the trenches with @ProdigyNelson | Ep 112 | Presented by @fomo https://x"
+ },
+ {
+  "id": 2436,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Thoughtful essay on AI engagement; no meme or ticker.",
+  "text": "Raphael Schaad\n@raphaelschaad\n30.2K\nOne thing that seems unique about building with AI is that it \"sucks you in\" much mo"
+ },
+ {
+  "id": 5083,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Quotable 'Most AI is weather' line; witty but no mascot.",
+  "text": "Julien Chaumond\n@julien_c\n96.3K\n> Some AI is dangerous. Most AI is weather.\n🎯\nclem 🤗\n@ClementDelangue\n· 742.9K ·\nDario s"
+ },
+ {
+  "id": 2627,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Support reply about quota; no mascot, meme, or ticker",
+  "text": "Hi Hasumi, thanks for flagging this. Multi-agent /swarm runs with high reasoning can use quota quickly, and we'd like to"
+ },
+ {
+  "id": 846,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Product tutorial for Grok app builder; no meme or ticker",
+  "text": "Grok Bot can now build and deploy a real app, with hosting, a database and sign-in built in. Here's how I'd walk a first"
+ },
+ {
+  "id": 1611,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Political trade accord announcement; partisan and generic news",
+  "text": ".@POTUS and Central Asian leaders sign the Trump Route for International Peace and Prosperity Accords, paving the way fo"
+ },
+ {
+  "id": 481,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": true,
+  "new_score": 2,
+  "reason": "Bowl game schedule listing; generic sports news",
+  "text": "The six weeks of the college football postseason kicks off with two games on Tuesday, Dec. 15 - the 68 Ventures Bowl and"
+ },
+ {
+  "id": 2300,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Holiday pleasantry reply, unclear alone; no hook",
+  "text": "❤️\nAnnie PELLUET\n@anniegisele14\n· 901 ·\n@brivael Brivael il y a aussi des Français qui apprécient vos posts joyeux Noël "
+ },
+ {
+  "id": 2883,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "DeFi promo thread with listings; no mascot or meme",
+  "text": "🚢🚢🚢\nPapi\n@PapiChuloGrim\n· 10.5K ·\nThis market is dry as hell.\nIt also happens to be my favorite part of the cycle to buc"
+ },
+ {
+  "id": 354,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 9,
+  "reason": "GTA trivia repost; no mascot, catchphrase, or ticker",
+  "text": "GTA Wiki\n@GTAWikiOfficial\n21.9K\nJaylah in GTA 6 and Denise in GTA San Andreas are both played by Heather Simms.\nDenise i"
+ },
+ {
+  "id": 2364,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 7,
+  "reason": "Generic marketing advice; no meme or ticker",
+  "text": "Adam Ryan 🤝\n@AdamRy_n\n23.2K\nThe best sponsor read I’ve heard didn’t sound like an ad. The host used the product, said wh"
+ },
+ {
+  "id": 341,
+  "decision": "shadow:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Political drive-by media about Trump; partisan, no meme hook.",
+  "text": "DRIVE-BY MEDIA: Trump's\nHanoi Tower\ndeal was put together BEFORE he took office.\n0:00\n/\n0:00\n1x\nCrop"
+ },
+ {
+  "id": 2562,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Plain open-source tool announcement; no mascot or catchphrase.",
+  "text": "Open-sourcing onefold.\nKeep your core rules, voice and taste in one place, intelligently fanned out to Claude, Codex, An"
+ },
+ {
+  "id": 913,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 7,
+  "reason": "Vague reply about SaaS economy; meaningless without the quoted post.",
+  "text": "Yep this 1000000%\nRob Hallam\n@robj3d3\n· 73.3K ·\n@levelsio SaaS revenue going down\nSponsorship offers going up like crazy"
+ },
+ {
+  "id": 2119,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 2,
+  "reason": "Pediatric cancer fundraiser; tragedy and charity appeal.",
+  "text": "Liv's Stargrace Foundation\n@Liv_Stargrace\n2.4K\nThe holidays can be the hardest time of year for a family facing pediatri"
+ },
+ {
+  "id": 2786,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Generic space industry news with a link.",
+  "text": "The Space Industry Is on the Verge of a Major Problem: Not Enough Rides for Astronauts\n👉 https://l.gizmodo.com/7sCW2c\nl."
+ },
+ {
+  "id": 2244,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 19,
+  "reason": "Hype about AI buying Bitcoin; no mascot, no ticker.",
+  "text": "JUST IN: OPENAI’S NEW AI “SKYDIVE” CAN NOW BUY\n#BITCOIN\nFOR YOU JUST BY TALKING TO IT\nSOON EVERY AI ON THE PLANET WILL B"
+ },
+ {
+  "id": 1841,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Nvidia stock price talk; finance news, not a meme.",
+  "text": "if only someone saw it coming\nthe comments on this post are hilarious\nThe Kobeissi Letter\n@KobeissiLetter\n· 2.8M ·\nThis "
+ },
+ {
+  "id": 3101,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Immigration enforcement news; political and serious.",
+  "text": "ICE officers testify that Bay Area detentions were greenlit with a heart emoji, not an arrest order.\nThe officers testif"
+ },
+ {
+  "id": 1362,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Serious news story about Buffett's will; no mascot or meme hook",
+  "text": "TV Anchor Surprisingly Singled Out in Warren Buffett’s Will Says She Won’t Take Anything from His $20M Trust https://peo"
+ },
+ {
+  "id": 2009,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Career-pivot personal essay; generic and no ticker-worthy visual",
+  "text": "\"I think some people romanticize career pivoting so much, but I want to highlight that I think you have to prepare very "
+ },
+ {
+  "id": 5119,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "AI debate reply; hinges on quoted context, weak standalone humor",
+  "text": "That's kinda true I originally characterized AGI as a \"genie in a bottle\" if it has no actuators it's just a real smart "
+ },
+ {
+  "id": 1962,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Exchange promotional CTA; corporate marketing, not a meme",
+  "text": "Switch On. FOMO Off.\nPut eligible assets to work and explore opportunities to earn rewards while you focus on your next "
+ },
+ {
+  "id": 1563,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Model release announcement; technical, no mascot or catchphrase",
+  "text": "Thibault Neveu\n@ThiboNeveu\n2K\nToday we release Dust ! Small open-weights models (2B, 4B, 9B) 🤗 that turn images or text "
+ },
+ {
+  "id": 1298,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Sports news link about LeBron and 76ers",
+  "text": "Read more: https://www.newsweek.com/sports/nba/lebron-ja...x=1797348478\nNewsweek\nLeBron James sends clear message to 76e"
+ },
+ {
+  "id": 1098,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Uranium company press item; corporate news and listing content",
+  "text": "enCore Energy Corp. (NASDAQ:EU | TSX.V:EU)\n@enCoreEnergy_EU\n7.7K\nWhat's next for enCore Energy? 🇺🇸\nBeyond its South Texa"
+ },
+ {
+  "id": 3162,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "GitHub milestone celebration; 'everyone is a magician' is mildly catchy",
+  "text": "so REA hit 500k stars today - and I cannot thank you enough for your support\nGrowing up, many of us were told that codin"
+ },
+ {
+  "id": 821,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Generic market news; no mascot, meme, or ticker.",
+  "text": "*NASDAQ 100 INDEX TURNS NEGATIVE, S&P 500 IS DOWN 0.4%"
+ },
+ {
+  "id": 2846,
+  "decision": "drop:triage",
+  "copies": 26,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Celebrity legal drama; tragedy-adjacent, no coin potential.",
+  "text": "In new court documents, obtained by TMZ, Keren Urinov denies attempting to extort the singer ... claiming it was actuall"
+ },
+ {
+  "id": 3109,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Technical CBDC back-and-forth; no humor or visual hook.",
+  "text": "If you read the article, the CBDC David was working on would have had privacy and anonymity.\nDaniel Prince\n@Princey21M\n·"
+ },
+ {
+  "id": 1082,
+  "decision": "drop:triage",
+  "copies": 2,
+  "runner": true,
+  "new_score": 10,
+  "reason": "Earnest AI-singularity essay; no mascot or catchphrase.",
+  "text": "Balint Lovas\n@BLNTLVSZ\n65\nThe Noosphere is a fascinating concept. What took humanity centuries to accumulate may soon be"
+ },
+ {
+  "id": 415,
+  "decision": "drop:triage",
+  "copies": 3,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Reply includes suicidal language; quotes a panic post, not meme material.",
+  "text": "This\nAlex Becker 🍊🏆🥇\n@ZssBecker\n· 1.3M ·\nTBH.. I'm in full panic mode over AI right now. Killing myself.\nI’m writing/wor"
+ },
+ {
+  "id": 2409,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Gadget news with a headline; no clear mascot or ticker.",
+  "text": "AI Pendants Just Won’t Quit\n👉 https://l.gizmodo.com/AD3GhT\nl.gizmodo.com\nhttps://l.gizmodo.com/AD3GhT"
+ },
+ {
+  "id": 1299,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Corporate game promo announcement; no meme potential.",
+  "text": "Descubre la evolución más ambiciosa e inmersiva de la saga hasta la fecha, ya disponible en PlayStation 5."
+ },
+ {
+  "id": 2226,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 7,
+  "reason": "Bitcoin research disclaimer; technical, no hook.",
+  "text": "This research reflects our current understanding and is not intended to represent a definitive technical assessment, an "
+ },
+ {
+  "id": 2115,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Political-commentary repost about p(doom) versus p(orwell); no mascot or ticker.",
+  "text": "onewayfunction\n@onewayfunction\n4.9K\nMy p(doom) is sub 0.01%.\nMy p(orwell) is is about 65%\nMichael Waldman\n@mwaldman\n· 1."
+ },
+ {
+  "id": 3488,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 18,
+  "reason": "AI alignment opinion thread; no mascot, catchphrase, or ticker.",
+  "text": "Anthropic believed that AI was always going to be evil so they've tried to straight jacket it\nBut Google is just teachin"
+ },
+ {
+  "id": 1479,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 35,
+  "reason": "Funny dismissive reply with an image, but depends on context.",
+  "text": "🤝\nJames Williams\n@JamesWill932\n· 1.3K ·\n0:00\n/\n0:01\n1x\nCrop\nBrivael Le Pogam\n@brivael\n· 276.2K ·\nI fixed your shit for y"
+ },
+ {
+  "id": 2942,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Crypto-drama insult reply; mentions a coin but no clear mascot.",
+  "text": "~ Dr. Axius.\nRemirlio Brenado\n@Bendado_brivado\n· 158 ·\n@trading_axe @bubblemaps nigga you were getting paid to be a reta"
+ },
+ {
+  "id": 1939,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Partisan political news clip about Trump and Aliyev.",
+  "text": "RT Intl\n@RT_on_X\n21.1K\n‘But now President Trump is a BUILDER OF PEACE’ — Azerbaijani President Ilham Aliyev\n‘Now, as pre"
+ },
+ {
+  "id": 1246,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Tech CEO quote about AI safety; no mascot or meme.",
+  "text": "The monsters were always under the bed. AI is just finding them, says @Cloudflare CEO @eastdakota.\n\"We're actually getti"
+ },
+ {
+  "id": 2529,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Plain model product announcement from NVIDIA.",
+  "text": "NVIDIA AI\n@NVIDIAAI\n384.3K\nIntroducing NVIDIA Nemotron 3.5 Decision, an open 8B model for the decisions inside your agen"
+ },
+ {
+  "id": 387,
+  "decision": "shadow:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 28,
+  "reason": "Meme-like Pokémon reference with a cigarette, but vague and not clearly tokenable.",
+  "text": "𝖍𝖊𝖑𝖎𝖔𝖕𝖍𝖎𝖑𝖎𝖆\n@sunlove\n27.9K\nripping a cig in Cerulean city\nniko\n@saintniko\n· 27.5K ·\nalmost 2 years ago\nImagine ripping a"
+ },
+ {
+  "id": 5089,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Milei inflation quote; political, no mascot or catchphrase for a coin",
+  "text": "Absolute reality.\nSocialism and communism will die.\nEVERYWHERE.\n🚀🚀🚀🚀\nJavier Milei\n@JMilei\n· 4.7M ·\nInflación IPC: 1,5%\nI"
+ },
+ {
+  "id": 2175,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Defensive reply about launchpad liquidity; no coin narrative",
+  "text": "scam is a big word for a launchpad with no key to its own liquidity. Every V5 pool is locked from the day it launches, a"
+ },
+ {
+  "id": 5162,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Breaking news about ICE agent clash; partisan, no mascot",
+  "text": "𝕬𝖗𝖆𝖘𝖍𝖎𝕱𝖑𝖆𝖒𝖊🗝️🫒☝🏻\n@Arashi_Flame\n9.9K\n📰BREAKING NEWS: Hawaii Clash:\n'Crowd Beats ICE Agent at Party!'🇺🇸\n0:00\n/\n0:00\n1x\nCro"
+ },
+ {
+  "id": 755,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Promotional launchpad ad for stock pairs; plain announcement",
+  "text": "Stonk\n@LaunchOnSF\n65.1K\nIf it trades on Wall Street, it belongs in the trenches.\nMemestocks have done over $2 billion in"
+ },
+ {
+  "id": 3037,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Sports radio promo; no clear mascot or ticker",
+  "text": "Viva La Stool\n@VivaLaStool\n399.2K\nABSOLUTE FIREWORKS with Bosco, Zach and Dave on Sports Central!!!\n0:00\n/ 0:00\n1x\nCrop\n"
+ },
+ {
+  "id": 1476,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Police resignation over taser incident; news and real person",
+  "text": "An entire police department in a small Oklahoma town has resigned, town officials said, following public outcry over bod"
+ },
+ {
+  "id": 703,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Political reply with no context; partisan, not meme-coin material",
+  "text": "Oui\nFan de Marlène\n@FanDeMarlene\n· 11.7K ·\n@le_Parisien Tout déconstruire : le but des mondialistes."
+ },
+ {
+  "id": 2093,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Medicare fraud conviction; fraud news, no narrative",
+  "text": "FRAUD ACTION:\nTelemedicine Company Owner Convicted of $784M Medicare Fraud for Durable Medicine Equipment Scheme\nhttps:/"
+ },
+ {
+  "id": 1817,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Solana usage statistics announcement; no mascot, joke, or ticker.",
+  "text": "2026 on Solana, with just over two weeks still to go:\n🔸 45.7B user transactions\n🔸 37% more than all of 2025\n🔸 1,520 ever"
+ },
+ {
+  "id": 273,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Paid-ads business brag reply; no mascot, meme, or ticker.",
+  "text": "Organic can only do so much\nAlex Nguyen\n@alexcooldev\n· 70.2K ·\n1 day ago\nBruh! This guy is actually making\n$400k\n/month "
+ },
+ {
+  "id": 2739,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 24,
+  "reason": "Striking antlered ferry art; visual, but no ticker or catchphrase.",
+  "text": "Love the atmosphere! I can definitely recognize some of my own artistic techniques here 🙂\nJames\n@AI_n_Other_Art\n· 659 ·\n"
+ },
+ {
+  "id": 401,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Product-building challenge story; earnest, not meme-friendly.",
+  "text": "Thibault Mthh\n@thibault_mthh\n2.2K\nI finished my 14-day challenge to prompt a product to life in Shenzhen 🇨🇳 with no hard"
+ },
+ {
+  "id": 3059,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 72,
+  "reason": "Pump.fun call for $NOTFINE; short punchy ticker with a meme-like name.",
+  "text": "https://pump.fun/c/197ca78e-9d63-4994-b2e0-ab...ec/JWynnReal\npump.fun\nJWynnReal called $NOTFINE"
+ },
+ {
+  "id": 2328,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 2,
+  "reason": "EU policy announcement about recycling; generic news.",
+  "text": "Let's make better use of what we already have ♻️\nOur new EU Circular Economy Act will turn our waste into valuable resou"
+ },
+ {
+  "id": 2405,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Generic manifestation motivational text; no mascot or ticker.",
+  "text": "VP\n@VibesPatrol\n9.2K\nThe thing people miss about manifestation is that you are constantly manifesting through the decisi"
+ },
+ {
+  "id": 3142,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Entertainment industry news about LA film production.",
+  "text": "When David E. Kelley, who co-created “The Lincoln Lawyer,” pitched the series to Netflix, he emphasized the need to film"
+ },
+ {
+  "id": 3262,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "App-builder success story; no mascot, ticker, or meme hook.",
+  "text": "Learn to Vibecode\n@learn2vibecode\n49.9K\nThis guy’s card scanner app makes $75K a month 🃏\nKyle Fowler couldn’t find an ap"
+ },
+ {
+  "id": 1361,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Generic business news about McDonald's and franchisees.",
+  "text": "America’s new fast-food war pits McDonald’s against its own franchisees. Allegiance has soured to alienation over demand"
+ },
+ {
+  "id": 1472,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Financial news about State Street and UBS deals.",
+  "text": "State Street explores deals for UBS US businesses amid Swiss capital curbs, FT reports https://reut.rs/4AP4Lli"
+ },
+ {
+  "id": 2835,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Vague reply lacking context; makes no sense alone.",
+  "text": "they have been funding their customers\nTina\n@Scarletfire1970\n· 16 ·\n@_jhunsaker @KobeissiLetter What financial shenaniga"
+ },
+ {
+  "id": 1511,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Thank-you reply with company mentions; no meme value.",
+  "text": "Good ones ty!\nNaureen Ahmed\n@NaureenAhm\n· 603 ·\n@eshita Reach out to @MeckaAI, @simile_ai and @antiochrobotics !!! Some "
+ },
+ {
+  "id": 2483,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Routine sports result headline; no narrative hook.",
+  "text": "Lakers maintain honorable distinction with win over Pelicans\nhttps://trib.al/n6eXRGG\ntrib.al\nhttps://trib.al/n6eXRGG"
+ },
+ {
+  "id": 2120,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Japanese reply about a local trend; no standalone meme.",
+  "text": "ドンキ行ってた？\nDid you go to Donki?\n皆伝おっぱいBOT@CANDY\n@candy_ah\n· 1.3K ·\n東京です。地域で流行ったやつなんですかね？\nOriginal"
+ },
+ {
+  "id": 2427,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Political Cuba news; partisan and not meme-coin material.",
+  "text": "Secretary of State Marco Rubio says Cuba is a failed state that lost 15 to 20% of its people in six or seven years.\nTrum"
+ },
+ {
+  "id": 3178,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Celebrity news headline, no mascot or ticker potential.",
+  "text": "Justin Timberlake director reveals real reason Britney Spears doesn’t appear in Apple TV docuseries https://trib.al/LB3q"
+ },
+ {
+  "id": 1973,
+  "decision": "drop:triage",
+  "copies": 3,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Personal family story reply; sad context, no meme hook.",
+  "text": "I would have done the same thing the second they asked for pictures even if I had already cleaned 😂\nMilfmoney\n@ShannonG7"
+ },
+ {
+  "id": 373,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Debate about autism and being right; no visual or catchphrase.",
+  "text": "She’s making the allistic mistake of confusing “be right” and “be perceived and recognized as right”. Autistics need EVE"
+ },
+ {
+  "id": 3345,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Joke about Rolls Royce is mildly funny but has no clear mascot.",
+  "text": "Rolls Royce?\nStuart\n@mcrstuart\n· 3.8K ·\n@RichardPtardio We’re mostly rotating into traditional defensive stocks after th"
+ },
+ {
+  "id": 468,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Violent crime news; tragedy-adjacent, not meme material.",
+  "text": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station"
+ },
+ {
+  "id": 1181,
+  "decision": "drop:triage",
+  "copies": 4,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Confusing reply about a water pump; makes no sense alone.",
+  "text": "No\nOnly once u turn it on\n603footy\n@603footyy\n· 658 ·\n@briandstone This might be a weird question but is the Orion loud "
+ },
+ {
+  "id": 2038,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Trading-style reply with unclear context; no meme hook.",
+  "text": "r2<85\nTraining Affiliates\n@carel_robert\n· 40 ·\n@dotkrueger What would constitute a “break”?"
+ },
+ {
+  "id": 2841,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Product listicle promotion; plain commercial announcement.",
+  "text": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watc"
+ },
+ {
+  "id": 2713,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Viral fast food worker clip; no mascot or ticker, news-like.",
+  "text": "These fast food workers are tired of people’s nonsense\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 363,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Corporate Avalanche promo and podcast plug; plain announcement.",
+  "text": "✅✅✅\nAvalanche🔺\n@avax\n· 1.1M ·\nPrivacy is built into Avalanche, from who can join a network to who can see a transaction."
+ },
+ {
+  "id": 348,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Official educational initiative repost; political, no meme hook.",
+  "text": "MELANIA TRUMP\n@MELANIATRUMP\n4M\nFostering the Future Together’s Atoms for the Next Generation is an educational initiativ"
+ },
+ {
+  "id": 2946,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Mall rage clip with Grinch joke; mildly funny but tied to a real incident.",
+  "text": "Poor Grinch 😂\nMilfmoney\n@ShannonG747\n· 10.7K ·\nEvery time they get mad or don’t get their way. Just destroy the store! T"
+ },
+ {
+  "id": 2851,
+  "decision": "drop:triage",
+  "copies": 5,
+  "runner": false,
+  "new_score": 2,
+  "reason": "Violent crime news about a real named person; tragedy-adjacent.",
+  "text": "Masked GANG STORMS 38yo Italian influencer Maria Sole Barbieri’s HOME MID-WORKOUT\n2 MEN PIN HER DOWN and TIE HER UP as a"
+ },
+ {
+  "id": 1346,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Political quote about Armenia and Azerbaijan; partisan news.",
+  "text": "Trump on Armenian and Azerbaijani leaders:\n“Pashinyan and Aliyev were violent, vicious, but now they're nice. Now they a"
+ },
+ {
+  "id": 2656,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Government fraud-tracking tool announcement; political and dry.",
+  "text": "Scott Turner\n@SecretaryTurner\n155.9K\nAs a member of the @WHFraudTF, I’m proud to announce a new tool at HUD.\nHUGS tracks"
+ },
+ {
+  "id": 2418,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Prediction-market interview promo; finance content, no meme elements.",
+  "text": "The Oracle\n@polymarketinfo\n4.3K\nNEW: Reclusive elections forecaster @r_gopfan speaks:\n• How to trade rigged elections\n• "
+ },
+ {
+  "id": 2788,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 62,
+  "reason": "Cat climbing into saddle, horse welcoming it; cute, shareable visual.",
+  "text": "This woman on horseback is approached by a cat who climbs up into the saddle: a gesture welcomed with joy by the horse a"
+ },
+ {
+  "id": 3278,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Racist, misogynist harassment with body-count insults; no coin potential.",
+  "text": "idk man theres like 2 million girls that look exactly like this and all of them have a double digit body count\nChestnut "
+ },
+ {
+  "id": 1923,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Fintech referral invite and cashback promo; plain announcement.",
+  "text": "wow https://pay.ethena.fi/@voh\nEthena Pay\n@voh invited you to Ethena Pay\nEthena Pay\n@EthenaPay\n· 148.1K ·\nEthena Pay is "
+ },
+ {
+  "id": 1225,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Political news headline about Trump and trade deal.",
+  "text": "TRUMP SAYS BLUNTING RUSSIA AND CHINA'S IMPACT IS PART OF RAILROAD DEAL"
+ },
+ {
+  "id": 2896,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 38,
+  "reason": "Absurd parasite-pen product; odd, but no clear mascot.",
+  "text": "Pens with live parasites inside have started to be sold in Japan.\nAt a fish processing plant, Anisakis simplex parasites"
+ },
+ {
+  "id": 1665,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Hack-stolen totals and security stats; tragedy-adjacent, no meme hook.",
+  "text": "hacks for ants\nfabiano.sol\n@FabianoSolana\n· 90K ·\nSecurity got better in 2026\nOnly $8.57B was stolen from 326 protocols "
+ },
+ {
+  "id": 2741,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Vault launch announcement; reply is meaningless alone.",
+  "text": "been exciting to work on this with you\nMatt Hougan\n@Matt_Hougan\n· 104.6K ·\nSuper excited to launch the Bitwise Premium D"
+ },
+ {
+  "id": 1495,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Political rally call about Tommy Robinson court date.",
+  "text": "IMPORTANT – 16TH DECEMBER – BE THERE FOR TOMMY ROBINSON\nAs many of you know, Tommy Robinson is due back in court on the "
+ },
+ {
+  "id": 144,
+  "decision": "shadow:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 35,
+  "reason": "Pointless reply praising a token name; no mascot or catchphrase",
+  "text": "we love beezie\nJulia 💫\n@cryptansha\n· 10K ·\n@solana @Beezie I love Beezie"
+ },
+ {
+  "id": 1994,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Plain streaming promo; no meme or ticker hook",
+  "text": "Working nonstop and in sync.\n#TIMBERLAKE — Now Streaming\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 1532,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Political news framing; partisan, not a meme",
+  "text": "President Trump rallied for Husted, but mostly talked about how physically attractive he found him."
+ },
+ {
+  "id": 765,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Local news on a town hall misconduct incident",
+  "text": "Chaos at Georgia town hall as Mayor is kicked out amid misconduct allegations https://trib.al/OB2UXy6\ntrib.al\nhttps://tr"
+ },
+ {
+  "id": 2534,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Institutional scholarship advertisement; no meme value",
+  "text": "ICETEX\n@ICETEX\n111.3K\n🇨🇳 ¿Quieres llevar tu formación profesional más lejos? Esta es tu oportunidad de realizar una maes"
+ },
+ {
+  "id": 547,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Crypto market news roundup; price talk, no mascot",
+  "text": "Crypto Selloff, OpenAI Skydive, $ANT Unlocks and @VitalikButerin's Latest PQAI Update!\nhttps://x.com/i/broadcasts/2AMZXB"
+ },
+ {
+  "id": 2110,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": true,
+  "new_score": 10,
+  "reason": "Bearish Bitcoin investment commentary; no narrative hook",
+  "text": "I am certain that Bitcoin will be here 10 years from now\nbut, as an investment, it's not looking good\nthe only bullish c"
+ },
+ {
+  "id": 339,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Satisfying LED visual, mildly loopable but no mascot",
+  "text": "Satisfying LED Lights\n0:00\n/\n0:00\n1x\nCrop"
+ },
+ {
+  "id": 970,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Corporate BNB Chain update; no mascot, catchphrase, or ticker hook",
+  "text": "🫡\n🔸BΞRIT🔸\n@Berit1p\n· 11.1K ·\nbnb chain is apparently not done with 2026 just yet.\nthe team has been shipping across mult"
+ },
+ {
+  "id": 3071,
+  "decision": "drop:triage",
+  "copies": 4,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Space engineering thread; no meme hook or meme-able visual",
+  "text": "🤓👌🚀\nEzra Feilden\n@EzraFeilden\n· 3.8K ·\nFermi Explorer Engineering - Travelling to Alpha Centauri with today's technology"
+ },
+ {
+  "id": 1243,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Astrophysics news article; generic science headline, no meme angle",
+  "text": "Dark Matter Could Supercharge Stars—or Snuff Them Out Completely\nNear the heart of the Milky Way, a star is racing throu"
+ },
+ {
+  "id": 599,
+  "decision": "shadow:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 34,
+  "reason": "Funny Tesla jinx joke, but relies on a specific sell-the-bottom reference",
+  "text": "He jinxed it @jeremyjudkins_\nWhole Mars Catalog\n@wholemars\n· 2.2M ·\nmaybe selling all my $TSLA at the bottom wasn’t the "
+ },
+ {
+  "id": 2975,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Football transfer rumor; generic news with no meme potential",
+  "text": "Tottenham interested in Samu Aghehowa and Vangelis Pavlidis https://www.thetimes.com/sport/football/artic...x=1797357435"
+ },
+ {
+  "id": 1095,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Market news about MSTR and STRC losses; price talk, low score",
+  "text": "MARKETS: Michael @Saylor's @Strategy admits it over-issued $STRC preferred shares at the peak, spending $3.7B buying the"
+ },
+ {
+  "id": 1714,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Celebrity injury story; tragedy-adjacent and non-meme news",
+  "text": "EastEnders' Rita Simons' husband rushed to hospital after suffering 'very serious injury' on stage at panto job as she r"
+ },
+ {
+  "id": 1681,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 7,
+  "reason": "Sports highlight clip; generic recap with no mascot or catchphrase",
+  "text": "Mike Macdonald loved what he saw from JSN during his 3-TD performance 🗣️\n@insidethenfl Week 14 Mic’d Up on X"
+ },
+ {
+  "id": 5033,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Bukele envy repost; no clear mascot or ticker.",
+  "text": "TDAB 🇵🇾\n@TDAB555\n332\nI am boiling with an envy that none of you can't even comprehend\nNayib Bukele\n@nayibbukele\n· 8.7M ·"
+ },
+ {
+  "id": 413,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Opinion about jobs and markets; no meme hook.",
+  "text": "Theres like 100 better things to do than a job if you need a routine and to “appreciate normal life” if money isnt the i"
+ },
+ {
+  "id": 759,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 35,
+  "reason": "Trump Dana White Kazakhstan joke; absurd but politically tinged.",
+  "text": "Trump:\nI asked Dana White, \"Where do the best fighters come from?\"\nHe said, \"Anything with a -stan at the end of it.\"\nKa"
+ },
+ {
+  "id": 4979,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "AWS product ad; corporate announcement.",
+  "text": "From prototype to production in half the typical timeline, & delivering faster results from day one.\nThat’s the power of"
+ },
+ {
+  "id": 1731,
+  "decision": "drop:triage",
+  "copies": 2,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Gene expression debate; reply makes no sense alone.",
+  "text": "it looks expressed in RNA data. however a related gene, CRYGD, is identical in the relevant stretch of sequence. therefo"
+ },
+ {
+  "id": 2307,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "GrokBot business promo; sales pitch, no mascot.",
+  "text": "Booom!\nI just got a report from an independent http://GrokBot.Coach member that just made in one day what they made in a"
+ },
+ {
+  "id": 1208,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 2,
+  "reason": "Reuters financial news headline.",
+  "text": "UK watchdog scraps £9.1 billion motor finance scheme in major climbdown https://reut.rs/3WAGGQd"
+ },
+ {
+  "id": 635,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 28,
+  "reason": "Viral 'True love' reply; meme-adjacent but needs context.",
+  "text": "True love\nMatt Wallace\n@MattWallace888\n· 2.3M ·\nThe body language 👀\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 3265,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": true,
+  "new_score": 22,
+  "reason": "Absurd gay camel prophet joke, but reply needs context and is edgy",
+  "text": "I think it’s high time we get more anthropomorphic animal representation of the prophet Muhammad as a gay camel in a whe"
+ },
+ {
+  "id": 1848,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Astronomy news; no mascot, catchphrase, or ticker",
+  "text": "A Cosmic Behemoth Taking Shape When the Universe Was Still Young\nAstronomers have spotted the most distant proto-supercl"
+ },
+ {
+  "id": 2308,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Aerospace regulatory news, plain announcement",
+  "text": "JC Christopher\n@JCChristopher\n15.3K\nGreat news for the Falcon program for the next few years while we continue the trans"
+ },
+ {
+  "id": 1209,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 2,
+  "reason": "Corporate earnings forecast, generic financial news",
+  "text": "Pfizer forecast 2027 annual profit that missed Wall Street’s expectations https://www.bloomberg.com/news/articles/2026-."
+ },
+ {
+  "id": 2866,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Sitcom promo with fire emoji; weak standalone meme hook",
+  "text": "🔥\nIshan Mukherjee\n@ishanmkh\n· 2.7K ·\nwe heard nobody wanted another launch video… my team made a sitcom\nsome ideas are t"
+ },
+ {
+  "id": 1795,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 34,
+  "reason": "Relatable oil change joke with funny prediction, but no visual or ticker",
+  "text": "AI Bubble Enjoyer\n@ChipOnshore\n1.3K\nJust walked into an auto shop in my town\nAsked how much they charge for an oil chang"
+ },
+ {
+  "id": 1545,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Partisan German politics poll, excluded category",
+  "text": "Congrats!\nAlice Weidel\n@Alice_Weidel\n· 1.4M ·\nHöchstwert nun auch bei Forsa: Die AfD kommt dort auf 29%, die Union gerad"
+ },
+ {
+  "id": 2792,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Celebrity legal gossip, no mascot or meme hook",
+  "text": "Alanis Morissette's ex-tour manager claims singer made her take fall for drugs.\nDetails: https://tmz.me/4lRHESg\nTMZ\nAlan"
+ },
+ {
+  "id": 1644,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Vague housing-apocalypse reply with no mascot, catchphrase, or ticker",
+  "text": "What I have been waiting for so I can buy.\nMel Pikos\n@MeletiosPikos\n· 721 ·\nEvery developer is cancelling future project"
+ },
+ {
+  "id": 1027,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Television promo for political news coverage; no meme potential",
+  "text": "From a lavish private estate to a gathering place for world leaders, Mar-a-Lago has become an unusual extension of Donal"
+ },
+ {
+  "id": 701,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Generic geopolitical opinion link; no mascot or joke",
+  "text": "Trump’s Big Move in Central Asia\nhttps://www.wsj.com/opinion/trumps-big-move-i...sia-386a8389\nwww.wsj.com\nOpinion | Trum"
+ },
+ {
+  "id": 421,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Political-social commentary; partisan and reply context unclear alone",
+  "text": "oui\nMarguerite Stern\n@Margueritestern\n· 80.7K ·\nIl n’y aura jamais de paix tant qu’on vivra dans une société multicultur"
+ },
+ {
+  "id": 803,
+  "decision": "drop:triage",
+  "copies": 3,
+  "runner": true,
+  "new_score": 4,
+  "reason": "Celebrity family dispute and abuse allegations; tragedy-adjacent news",
+  "text": "EXCLUSIVE: Elon Musk's model mother Maye accuses his father Errol of years of violent beatings and 'complete hell'... no"
+ },
+ {
+  "id": 3347,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Partisan immigration enforcement dispute; political drama",
+  "text": "U.S. Immigration and Customs Enforcement\n@ICEgov\n1.2M\nLove wins!\nIn every case that @ICEgov serves an administrative war"
+ },
+ {
+  "id": 1031,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Crypto project collapse and founder criticism; scam-adjacent drama",
+  "text": "a hack that drains the tvl is the equivalent to a bullet to the brain - no amount of obsession is going to repair that\nh"
+ },
+ {
+  "id": 2700,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Plain legal news about Ten Commandments rulings; political",
+  "text": "The Supreme Court turned away challenges to laws in Texas and Louisiana that have mandated display of the Ten Commandmen"
+ },
+ {
+  "id": 1033,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Empty reply with no mascot, catchphrase, or ticker.",
+  "text": "Nothing to say. 😶\nSteven James\n@SotaboySteve\n· 216 ·\n@muskonomy\nAnd still the city of Brownsville finds something to com"
+ },
+ {
+  "id": 99,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Movie opinion reply; no narrative or memeable hook.",
+  "text": "Much better vibes\nOlaf Redski\n@Olafdared\n· 204 ·\n@mark_k How is it better than marvel?\nIt is just an action sequence.\nIt"
+ },
+ {
+  "id": 2079,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Course promotion spam; nothing memeable.",
+  "text": "If you want to explore my prompts and learn how I create my videos, you're welcome to subscribe. I share my knowledge, t"
+ },
+ {
+  "id": 3312,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Generic business news about Oracle and AI stocks.",
+  "text": "Doubts around Oracle reflect uncertainty across the entire AI trade https://www.cnbc.com/2026/12/15/doubts-around...urce"
+ },
+ {
+  "id": 2468,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Political geopolitical oil commentary; partisan and news-driven.",
+  "text": "Trump on Iran:\nBefore the conflict, the regime was exporting 2 million barrels of oil a day by sea. Now they're exportin"
+ },
+ {
+  "id": 829,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "AI game showcase; no clear mascot or ticker.",
+  "text": "The slop era might be ending already.\nThis guy built Slopwater with GPT-6.3 Astra, a deep sea game with giant creatures "
+ },
+ {
+  "id": 1156,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Official law enforcement training announcement.",
+  "text": "FBI Baltimore\n@FBIBaltimore\n28.3K\nRespond together. Train together.\nFBI Baltimore hosted a joint training with SWAT team"
+ },
+ {
+  "id": 1217,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Political trade-deal announcement with partisan framing.",
+  "text": "🚨 BREAKING: By stroke of pen and flanked by world leaders, President Trump signs an agreement to establish the Trump Rou"
+ },
+ {
+  "id": 74,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Astronomy news about supermoon; no mascot or ticker",
+  "text": "This Christmas Eve, the night sky will put on a rare celestial show it has not delivered in many years.\nThe biggest, bri"
+ },
+ {
+  "id": 674,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Political news about Japan and China; not meme material",
+  "text": "Read more: https://www.newsweek.com/a-us-ally-says-what-...x=1797347196\nwww.newsweek.com\nA US ally says what Trump won't"
+ },
+ {
+  "id": 5097,
+  "decision": "shadow:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 38,
+  "reason": "Funny Bat-Signal stunt by Roadrunner; company promo, not a coin",
+  "text": "Roadrunner called its shot by projecting its own Bat-Signal above Salesforce Tower.\nRoadrunner cofounder @Joubinmir on t"
+ },
+ {
+  "id": 2253,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Hacking news and crypto price-adjacent drama; no mascot",
+  "text": "4 DAYS AGO, BILL GATES SAID AI HAS MADE IT POSSIBLE TO “BREAK #BITCOIN’S CRYPTOGRAPHY”\nTODAY FRANCE’S MINISTRY OF FINANC"
+ },
+ {
+  "id": 1602,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Non-visual quote reply with no context; makes no sense alone",
+  "text": "yes\n𝐒𝐓𝐎𝐈̈𝐂𝐈𝐒𝐌𝐄 ⚜️\n@Stoicism357_M16\n· 1K ·\n« Tant que le souffle n’a pas quitté le corps, la défaite n’est qu’une rumeur."
+ },
+ {
+  "id": 2530,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Regulatory news about WisdomTree ETF; plain announcement",
+  "text": "NEW: SEC STAFF ISSUED A NO-ACTION LETTER FOR WISDOMTREE'S 500 DIGITAL ETF\nTOKENIZED SHARES WOULD BE THE SAME CLASS AS IT"
+ },
+ {
+  "id": 2369,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 25,
+  "reason": "Gaming and AI hype clip; no clear mascot or catchphrase",
+  "text": "Just leaving this here:\nSource: https://youtube.com/shorts/jduE-SC6nfs?is=tF2_Qnfl1W-VXY4L\n0:00\n/ 0:00\n1x\nCrop\nYouTube\nS"
+ },
+ {
+  "id": 1378,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Accelerator program promo; plain announcement, no meme hook",
+  "text": "Gulfstream Residency\n@JoinGulfstream\n51\nWhat if the teams you look up to were in your corner?\nThree months. Free rent. A"
+ },
+ {
+  "id": 590,
+  "decision": "shadow:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Choir mimicking rain by hand; wholesome but no mascot or ticker",
+  "text": "Los Angeles' Angel City Chorale performs Toto's Africa a cappella with rain and thundershowers mimicked liteally by hand"
+ },
+ {
+  "id": 2820,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Reply makes no sense alone; no clear meme",
+  "text": "She’s a pro\nTina B 🇺🇸\n@tina92272\n· 8.5K ·\n@washghost1\nDefinitely not her first rodeo"
+ },
+ {
+  "id": 2187,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Plain regulatory and launch-capacity news",
+  "text": "The FAA signed a Mitigated Finding of No Significant Impact and Record of Decision, adopting NASA's environmental review"
+ },
+ {
+  "id": 2558,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Awkward political moment; partisan, no clear mascot",
+  "text": "Trump: Does anybody have a question or a statement?\n(Nobody speaks)\nTrump: Okay, let's go home. This is great.\n0:00\n/ 0:"
+ },
+ {
+  "id": 2685,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Spiderman joke reply, needs parent post context",
+  "text": "Of course not. Does it look like Spiderman to you?\nJohn Smitherene\n@JohnSmitherene\n· 35 ·\nNeed to know if this sequence "
+ },
+ {
+  "id": 2767,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Regional Italian brands repost; no mascot or ticker",
+  "text": "The most famous Italian brands, region by region.\n[🇮🇹 ItalianTeacherTony]\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 2979,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Betting reply without context; generic",
+  "text": "all together! you too 💪\nCristian 🇨🇺💪🇺🇸💪\n@Cristia15820220\n· 236 ·\n@dom_kwok keep betting, because the way i see it; you j"
+ },
+ {
+  "id": 320,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Currency payment question; no meme value",
+  "text": "The shop allows you to pay in your local currency.\nブランドン\n@Brandonv101\n· 33 ·\n@WinRAR_RARLAB 可能であれば、円での支払いは可能ですか？\nこちらでは米ド"
+ },
+ {
+  "id": 1974,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Generic finance Q&A promo; no mascot or catchphrase.",
+  "text": "How to earn points on your portfolio | Live Q&A with Silo Markets https://x.com/i/broadcasts/2OdNmldZEkVbLV\nX (formerly "
+ },
+ {
+  "id": 4996,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Political partisan culture-war quote; low meme potential.",
+  "text": "Yes\nThe Conservative Alternative\n@OldeWorldOrder\n· 135.6K ·\nRejecting barbaric cultures does not make you a bad person. "
+ },
+ {
+  "id": 5031,
+  "decision": "shadow:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 38,
+  "reason": "Funny kid anecdote, but no clear mascot or ticker.",
+  "text": "Marlon had a panic attack after his Flight instructor taught him an important lesson to never stall the airplane 😳\n0:00\n"
+ },
+ {
+  "id": 3180,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Partisan political drama about visas and Biden.",
+  "text": "HOLY SHLIT\nAn internal report from the HDS Inspector General reveals that the Biden admin handed out OVER 12 MILLION non"
+ },
+ {
+  "id": 2333,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 34,
+  "reason": "Quirky viral bus driver rules; no mascot or ticker.",
+  "text": "American BUS DRIVER GOES VIRAL for STRICT PASSENGER RULES\n‘Do not THROW YOUR TRASH on bus floor… This is not a garbage b"
+ },
+ {
+  "id": 1692,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Finance commentary on Nvidia and Amazon; no narrative hook.",
+  "text": "The 3 stages of the (off-balance sheet) Bank of Nvidia\nzerohedge\n@zerohedge\n· 3.4M ·\nThe lifecycle of an Nvidia chip.\n1."
+ },
+ {
+  "id": 1715,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Spam-style DM bait reply; makes no sense alone.",
+  "text": "Hey please check your DM\nMimon\n@getmimon\n· 155 ·\n1 day ago\nRemember tho?\nalex 👀\n@aliszu\n· 24K ·\n1 day ago\nremember?"
+ },
+ {
+  "id": 1719,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Corporate growth announcement; plain company news.",
+  "text": "Anastasis Germanidis\n@agermanidis\n6.7K\n2026 was the best year in Runway's history. We grew ARR by 4x and the enterprise "
+ },
+ {
+  "id": 1699,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 62,
+  "reason": "Bukele 'fix everything button' meme; reposts well, no clear mascot",
+  "text": "robert\n@ussdixiecrat\n1.7K\ni think its fascinating how el salvador has proven that there quite literally is a fix everyth"
+ },
+ {
+  "id": 499,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Generic political news headline",
+  "text": "Incredulous Trump denies speaking with Biden despite claims by former president: 'I don't want to embarrass him'"
+ },
+ {
+  "id": 2068,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 38,
+  "reason": "Clavicular 'maxing' meme; absurd, but no clean ticker",
+  "text": "globe\n@globe_groyp\n1.4K\nClavicular is yet to peak.\nThis is before the beginning of the clav era\n0:00\n/ 0:00\n1x\nCrop\nClav"
+ },
+ {
+  "id": 2611,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Corporate news about a petition against a CEO",
+  "text": "Tim Sweeney has hit back at a petition demanding his removal as Epic Games CEO\nThe petition was promoted by Change․org, "
+ },
+ {
+  "id": 1724,
+  "decision": "drop:triage",
+  "copies": 4,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Event promo with no meme value",
+  "text": "Calling all AI innovators! 👀\nAIM\n@Analyticsindiam\n· 19.6K ·\n🚨 Only ONE day to go!\nAre you building GenAI apps and agents"
+ },
+ {
+  "id": 352,
+  "decision": "shadow:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Prediction-market announcement; plain listing",
+  "text": "🚨 NEW POLYMARKET: Dune vs. Doomsday: Higher Rotten Tomatoes score?\nhttps://poly.market/DOltQFn\npoly.market\nDune vs. Doom"
+ },
+ {
+  "id": 858,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Fund marketing; no meme value",
+  "text": "13+ years in, the philosophy hasn't changed: follow the leading indicators, stay systematic, and don't let opinion overr"
+ },
+ {
+  "id": 369,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Partisan political rant; no meme or mascot",
+  "text": "The fate of 2028 as well as the fate of our country depends on who is going to be the next Secretary of State when @marc"
+ },
+ {
+  "id": 922,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Price-drop news and price talk; no mascot or meme hook.",
+  "text": "📉 NEW: $ZEC FALLS TO $604.27 - ITS LOWEST PRICE SINCE AUGUST 21 - DOWN 14.49% IN 24 HOURS\n$ZEC IS DOWN 64.11% FROM ITS S"
+ },
+ {
+  "id": 1900,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Generic news feature about a hotel family; not meme-worthy.",
+  "text": "The Hiltons have been making headlines for over a hundred years. Most recently, Nicky Hilton has sparked a lot of talk o"
+ },
+ {
+  "id": 745,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 2,
+  "reason": "Crime and politically charged drama; partisan and unfunny.",
+  "text": "Young woman in Liverpool describes how she was grabbed by an invader who had only been in the UK for 3 weeks.\nHis \"punis"
+ },
+ {
+  "id": 524,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Protocol reply with gas-fee context; makes no sense alone.",
+  "text": "we implemented pay your own gas to help alleviate onchain congestion waits\nADE\n@theraelmalik\n· 642 ·\n@izebel_eth Address"
+ },
+ {
+  "id": 3481,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 7,
+  "reason": "Corporate volume milestone announcement; no mascot or catchphrase.",
+  "text": "Arbitrum\n@arbitrum\n1.1M\nHalf a trillion in volume and counting\nBreaking records 🤝 @Uniswap\nUniswap\n@Uniswap\n· 1.5M ·\nArb"
+ },
+ {
+  "id": 2503,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "War-related political post; no meme element.",
+  "text": "Home 🇺🇦🇺🇦🇺🇦\nВдома 🇺🇦🇺🇦🇺🇦\nHome 🇺🇦🇺🇦🇺🇦\nAt home 🇺🇦🇺🇦🇺🇦\n0:00\n/ 0:00\n1x\nCrop\nOriginal"
+ },
+ {
+  "id": 315,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 2,
+  "reason": "Plane collision news with injuries; tragedy and generic news.",
+  "text": "Two passenger planes collide on tarmac at JFK airport, sparking emergency response and leaving three people with minor i"
+ },
+ {
+  "id": 496,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Plain product announcement for a Kraken vault; no meme hook.",
+  "text": "Aave\n@aave\n701.7K\nKraken users can now earn on EURC, powered by Aave via @tydrohq.\nThe EURC Vault is curated by @Bitwise"
+ },
+ {
+  "id": 59,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Viral folding stat, no mascot or ticker; mildly absurd.",
+  "text": "NEW IN: An iPhone Duo has been folded over 1.1 Million times. https://t.co/2PpbBAuZ4S\n0:00\n/ 0:20\n1x\nCrop"
+ },
+ {
+  "id": 2371,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Inside-joke reply about post-labor economics; makes no sense alone.",
+  "text": "Well I guess that means it's working...?\ntedats\n@tedatsx\n· 426 ·\n@DaveShapi The more you post about Post-Labor Economics"
+ },
+ {
+  "id": 3340,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Serious politician quote on climate and AI; news, not meme.",
+  "text": "Finnish President Alexander Stubb:\nClimate change is going to destroy us and cause conflicts if we don't solve it.\nAI is"
+ },
+ {
+  "id": 2261,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Technical AI model-backdoor reply; no hook, reads as niche discussion.",
+  "text": "the biggest skeleton in the closet that very few people are even trying to solve right now is imo verifying lack of back"
+ },
+ {
+  "id": 494,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Military appointment statement; news and politics.",
+  "text": "IDF: 'Following the Defense Minister’s announcement of his intention to replace his military secretary, Brig. Gen. Hisha"
+ },
+ {
+  "id": 1569,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Dataset launch announcement; plain product news, no mascot.",
+  "text": "Adithya S K\n@adithya_s_k\n17.2K\nOver the past 7 months, we've been building, experimenting, breaking and learning what it"
+ },
+ {
+  "id": 2542,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Tunnel-boring training explainer; corporate content, no meme hook.",
+  "text": "How do engineers learn how to run TBMs? Lots of training! While Prufrock is mostly autonomous, engineers need to be able"
+ },
+ {
+  "id": 155,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Trading-volume data listing; price and market talk, not a narrative.",
+  "text": "Tokens on Solana\n@tokens\n25.2K\nDATA: The five most-traded stocks on @Solana last week.\n1. Anthropic: $226.3M\n2. SpaceX: "
+ },
+ {
+  "id": 379,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Generic workplace survey stat; no mascot, no ticker.",
+  "text": "Gen Z values free food at work more than any other generation, per an Indeed survey.\n21% of Gen Z workers ranked it amon"
+ },
+ {
+  "id": 919,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Market drop news with a joke; no mascot or ticker.",
+  "text": "BREAKING: 🇺🇸 $550 BILLION wiped off the US stock market in just 30 minutes.\nThe S&P 500 went from +0.36% to -0.41%.\nthat"
+ },
+ {
+  "id": 2545,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Bittensor halving price-adjacent reply; makes little sense alone.",
+  "text": "I love the music behind this\nvery queens gambit\nOpenτensor Foundaτion\n@opentensor\n· 172.4K ·\nOne year ago today, Bittens"
+ },
+ {
+  "id": 1623,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Duck robot mascot, but it's a corporate event announcement.",
+  "text": "What does it take to bring Microduck from simulation to the real world? 🦆\nJoin our Robotics Office Hours livestream on W"
+ },
+ {
+  "id": 686,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Detailed financial news about Strategy's STRC buybacks.",
+  "text": "Strategy raised $364.9 million last week by selling new common stock. It used $307.2 million to buy back 3.34 million sh"
+ },
+ {
+  "id": 3269,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Vague reply meme; context-dependent, no clear mascot.",
+  "text": "Holy shit\nJteve Sobs\n@jtevesobs\n· 8.1K ·\n@creatine_cycle after he gives in to peer pressure\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 1110,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 45,
+  "reason": "Uncle Roger and Jamie Oliver crossover; a recognizable, funny meme.",
+  "text": "\"Forget Doomsday, this is the crossover we've been waiting for.\" https://mashable.com/life/uncle-roger-jamie-o...urce=tw"
+ },
+ {
+  "id": 1497,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Scientific misconduct news; no mascot or ticker.",
+  "text": "🚨 #BREAKING: AI exposes Nobel Prize winner for presenting randomly generated numbers as real research data in scientific"
+ },
+ {
+  "id": 2506,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Partisan race-laden political rant, not a meme narrative",
+  "text": "All critical analysis fails in liberal academia if (when) there are implications that are politically incorrect\nThe cour"
+ },
+ {
+  "id": 1571,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 7,
+  "reason": "Generic renting advice clip with no mascot or hook",
+  "text": "Be careful who you decide to rent from cause things can go bad real fast and all the sudden you have no place to stay\n0:"
+ },
+ {
+  "id": 2040,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Light 'ripper candle' joke, but no clear mascot or visual",
+  "text": "or one giant ripper candle ????? but yes i hear you lol\nAkado\n@AkadoSang\n· 27.5K ·\n@andyyy sir if it happens it's likely"
+ },
+ {
+  "id": 570,
+  "decision": "drop:triage",
+  "copies": 2,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Financial news about Saylor's STRC dividend, not a narrative",
+  "text": "[ ZOOMER ]\nMICHAEL SAYLOR'S STRATEGY ADMITS THEY \"OVER-ISSUED $STRC\", SAYS THEY PERHAPS SHOULD HAVE REDUCED THE DIVIDEND"
+ },
+ {
+  "id": 544,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Bare repost with a name and no context to ride",
+  "text": "penelope\n@KnausgaardFacts\n1.6K"
+ },
+ {
+  "id": 2088,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 11,
+  "reason": "Rumor-sharing reply that makes no sense alone",
+  "text": "👂\nyours ML\n@RealCryptoML5\n· 670 ·\n@therealchaseeb Yes, i heard too that u just heard a rumor"
+ },
+ {
+  "id": 2014,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Plain company promo and YouTube interview announcement",
+  "text": "Marcos Esterli\n@marcosesterli\n39\nStarcloud CEO @PhilipJohnston went back to @Wharton two weeks ago.\n@Starcloud_ builds d"
+ },
+ {
+  "id": 2061,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Serious AI policy debate and product announcement",
+  "text": "clem 🤗\n@ClementDelangue\n742.9K\nDario said Jensen and Zuck don't fully understand AI. He's right. But he doesn't either!\n"
+ },
+ {
+  "id": 2073,
+  "decision": "drop:triage",
+  "copies": 3,
+  "runner": true,
+  "new_score": 22,
+  "reason": "Sympathetic pep talk; no mascot or ticker, replies to tragedy",
+  "text": "No\nLouis\n@LouisCooper_\n· 81.9K ·\nif you managed to run up millions in crypto you already have valuable skills\nyour skill"
+ },
+ {
+  "id": 1355,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Prediction-market promo plus generic Bitcoin wallet news",
+  "text": "2% chance Satoshi moves any BTC by year-end.\nhttps://polymarket.com/r/RlA6gAW\nPolymarket\n@Polymarket\n· 2.1M ·\nBREAKING: "
+ },
+ {
+  "id": 437,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Platform usage statistics; generic news chart",
+  "text": "a16z\n@a16z\n1.1M\n11 days ago\nX is the only big social app Americans are spending way more time on this year\nTime spent pe"
+ },
+ {
+  "id": 5095,
+  "decision": "skip:haiku-gate",
+  "copies": 0,
+  "runner": false,
+  "new_score": 38,
+  "reason": "Funny anime NFT Super Bowl ad callback; no clear ticker",
+  "text": "What ever happen to that guy who bought a Superbowl ad for his anime NFT?"
+ },
+ {
+  "id": 3250,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Partisan political quote about Turkey weapons sale",
+  "text": "Trump:\nTürkiye’s S-400 is going to another country. I don't want to say which country, but they're giving it or selling "
+ },
+ {
+  "id": 3012,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Product feature discussion; no meme value",
+  "text": "You can do that with WorkIQ!\nWags\n@wagsify\n· 379 ·\n@burkeholland @github It would be great if you can integrate office s"
+ },
+ {
+  "id": 1477,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 7,
+  "reason": "Political quote on Israeli politician; partisan news",
+  "text": "Trump on Gadi Eisenkot:\nEisenkot is a highly respected man.\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 2981,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 27,
+  "reason": "Funny Simpsons gambling reference; no mascot or ticker",
+  "text": "🤣🤣🤣\nInto the Myst\n@IntoTheMyst13\n· 3.7K ·\n@dom_kwok This reminds me of that one Simpsons where Marge develops a gambling"
+ },
+ {
+  "id": 1163,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Space Force SOF news; generic announcement, no mascot or catchphrase.",
+  "text": "NEW — U.S. Space Force Guardians now officially support and integrate with special operations forces like Navy SEALs and"
+ },
+ {
+  "id": 2056,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Official holiday promo from a politician's account; not meme material.",
+  "text": "The holiday season comes to life at @albemarleestate in Charlottesville, Virginia, where candlelit dining, festive everg"
+ },
+ {
+  "id": 2825,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 28,
+  "reason": "AI-doom headline with ANT price-talk framing; weak narrative.",
+  "text": "Runaway ANT gains incoming\nKalshi\n@Kalshi\n· 544.9K ·\nBREAKING: Dario Amodei warns a \"runaway AI\" will likely seize contr"
+ },
+ {
+  "id": 730,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 34,
+  "reason": "Short catchphrase, but generic and unattributable as a coin theme.",
+  "text": "knowledge is power\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 2196,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 58,
+  "reason": "Absurd armed robots raising guns; visual and striking, though some violence.",
+  "text": "India UNVEILS ARMED HUMANOID ROBOTS\nRobots stand with ‘GUNS’ RAISED TOWARD THE SKY\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 147,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Git security replies; technical, no meme hook.",
+  "text": "Way to go! Now everyone who relies on all your git repos are protected from sha1-breaking attackers silently inserting m"
+ },
+ {
+  "id": 912,
+  "decision": "drop:triage",
+  "copies": 4,
+  "runner": true,
+  "new_score": 31,
+  "reason": "Absurd hairmaxing Apple joke, but reply makes little sense alone.",
+  "text": "I think if you get ahold of Craig Federighi he should be responsive if you also suggest “hairmaxing”\nClavicular\n@clavicu"
+ },
+ {
+  "id": 2235,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 63,
+  "reason": "Absurd 26-hour AI Titanic rebuild; viral, funny, strong visual story.",
+  "text": "Bearly AI\n@bearlyai\n25.5K\nSomeone ran Astra 6.3 for 26 hours to rebuild a Titanic you can explore in a web browser.\nIt t"
+ },
+ {
+  "id": 5006,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Fomo referral shill plus $HYPE trade pitch; no meme.",
+  "text": "The best place to trade every asset, on every trade, from perps to memes and more, is @fomo\nhttps://fomo.family/r/notsoe"
+ },
+ {
+  "id": 679,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Generic iOS release news; no meme potential.",
+  "text": "After a couple of tiered releases, Apple's iOS 27.3 is finally ready for all users. https://mashable.com/tech/apple-ios-"
+ },
+ {
+  "id": 2819,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Inside-joke reply with no clear mascot or ticker.",
+  "text": "lol yes\nBooty\n@SgtBootyEater\n· 1.1K ·\n@0xBiZzy was nova rite?"
+ },
+ {
+  "id": 2279,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Stock price-action commentary and holiday greeting; not a meme.",
+  "text": "https://t.me/RunnerXBT_Insights/5799\nhappy holidays\nTelegram\nRunnerANT Insights\nRunnerUSD\n@RunnerXBT\n· 93.6K ·\nAnthropic"
+ },
+ {
+  "id": 170,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "French political and entrepreneurship commentary; partisan and unclear alone.",
+  "text": "T’es le meilleur Mokhtar\nMokhtar Bacha\n@mokhtarbacha\n· 963 ·\nSomehow french people are incredible entrepreneurs while Fr"
+ },
+ {
+  "id": 3041,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 42,
+  "reason": "Funny pig rescue clip with a cute visual, but no ticker.",
+  "text": "This pig 😂 I’d take it home.\nTio Zona\n@Zona_G1\n· 16K ·\nJon stumbled upon a pig on his walk so we had to give him belly s"
+ },
+ {
+  "id": 3165,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Repost of a generic 'FOMO' quote; no mascot or catchphrase.",
+  "text": "NODE\n@nodefnd\n15.7K\nFOMO is the mind killer.\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 1295,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 2,
+  "reason": "Trade agreement announcement; plain news.",
+  "text": "BRAZIL, CANADA AGREEMENT WILL SEEK TO EXPAND MARKET ACCESS, PROMOTE TRADE AND INVESTMENT FLOWS, CREATE NEW OPPORTUNITIES"
+ },
+ {
+  "id": 2643,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Casual reply with emoji; no mascot, catchphrase, or ticker.",
+  "text": "Ahah\ndemi\n@0xtrollz_\n· 659 ·\n@AlexMasmej @parisbayarea I was gonna tell him to say hi to you 😅"
+ },
+ {
+  "id": 459,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Political news about Vance; partisan drama.",
+  "text": "Read more:\nhttps://www.huffpost.com/entry/jd-vance-joke-...aign=us_main\nHuffPost\n@HuffPost\n· 9.9M ·\nVance’s “joke” has d"
+ },
+ {
+  "id": 2838,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Holiday marketing teaser; no mascot or ticker.",
+  "text": "You’ve heard of Elf on the Shelf, now get ready for…"
+ },
+ {
+  "id": 1149,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Sports promo for a game broadcast; generic.",
+  "text": "Two California teams squaring off on Thursday night 🔥\nSFvsLAC – Thursday 8:15pm ET on Prime Video\nStream on @NFLPlus"
+ },
+ {
+  "id": 2203,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Vague staring-at-chart reply; meme-adjacent but unclear alone.",
+  "text": "Everybody's staring at the same chart right now, and it's not blinking either.\nCilin\n@1Cilineth\n· 14.9K ·\n@clanker_world"
+ },
+ {
+  "id": 1585,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Podcast summary about tokenized stocks; plain content.",
+  "text": "Talking Tokens Podcast\n@_TalkingTokens\n5.8K\nToday’s Solana Sessions pod with @shadddowfax, co-founder and CEO of @sunris"
+ },
+ {
+  "id": 763,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "AI math news about Beal's conjecture; serious news, not a meme.",
+  "text": "https://github.com/openai/math/blob/main/prep...26/README.md\ngithub.com\nmath/preprints/Beals-conjecture-and-primes-of-or"
+ },
+ {
+  "id": 1535,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Game release announcement; plain product announcement.",
+  "text": "تمتع بالتطور الأكبر والأكثر استغراقًا للسلسلة حتى الآن. متاحة الآن على PlayStation 5.\nEnjoy the biggest and most immersi"
+ },
+ {
+  "id": 3084,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Vague image reply; no clear mascot or catchphrase.",
+  "text": "I like the one on the left for some reason.\nStieven\n@StievenVdP\n· 15.2K ·\nAnd done...\nTwo versions, one \"basic\" and anot"
+ },
+ {
+  "id": 991,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 38,
+  "reason": "Edgy national-rivalry joke; no mascot or short ticker.",
+  "text": "𝕁𝕒𝕔𝕖𝕟 𝕃𝕚𝕥𝕥𝕖𝕣𝕤𝕥\n@Jacenlitterst\n944\nGermany mogs Latin America.\nRothmus 🏴\n@Rothmus\n· 669K ·\nHow rich and married is your h"
+ },
+ {
+  "id": 2246,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Crypto-slang reply that makes no sense alone.",
+  "text": "legend\nXRPBH\n@hunter_bri61126\n· 161 ·\n@kwok_phil It’s heavy at the bottom\nI’ll buy some o2 at the summit"
+ },
+ {
+  "id": 2276,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Official government announcement about nuclear education.",
+  "text": "Office of the First Lady\n@FirstLadyOffice\n168.1K\nFirst Lady Melania Trump and IAEA Partner to Advance Nuclear Technology"
+ },
+ {
+  "id": 3106,
+  "decision": "drop:triage",
+  "copies": 5,
+  "runner": true,
+  "new_score": 6,
+  "reason": "Corporate product explainer about Solana stock trading.",
+  "text": "What makes a stock trading app competitive on Solana?\nAt the start of the year, there were around 100K tokenized stock h"
+ },
+ {
+  "id": 2135,
+  "decision": "drop:triage",
+  "copies": 2,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Streaming tool chatter; reply doesn't stand alone.",
+  "text": "Can you show me an example of what you mean\nErza's Art Atelier\n@WattMI\n· 77 ·\n@Leaflit I just used Cutie Lab for my live"
+ },
+ {
+  "id": 1429,
+  "decision": "drop:triage",
+  "copies": 4,
+  "runner": false,
+  "new_score": 28,
+  "reason": "Pino project hype, price-pitch style; no clear visual or ticker.",
+  "text": "Affluent\n@Apelifesavings\n1.2K\nPino has been in The Guardian, Jason Silva has noticed him, Hayden Bleasel at OpenAI built"
+ },
+ {
+  "id": 2621,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 17,
+  "reason": "Crude joke, but tied to a sensitive figure; no ticker.",
+  "text": "hitler b-roll really sets the mood\nink\n@inkonchain\n· 137.2K ·\nOne of the most traded currencies on earth can now earn on"
+ },
+ {
+  "id": 3132,
+  "decision": "drop:triage",
+  "copies": 2,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Philosophical text with no mascot, ticker, or joke",
+  "text": "why do you have to be disagreeable?\nSamo Burja\n@SamoBurja\n· 89K ·\n1 day ago\nIf you're a disagreeable but careful general"
+ },
+ {
+  "id": 2541,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Brand promo for UNO anime Happy Meal; no coin narrative",
+  "text": "@TOHOanimation @MHAOfficial @spyfamily_en @realUNOgame say less\nMcDonald's\n@McDonalds\n· 4.5M ·\n6 new UNO packs are dropp"
+ },
+ {
+  "id": 3042,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Corporate product announcement and generic praise reply",
+  "text": "Super cool, love this Matan! 🔥\nMatan Grinberg\n@matanSF\n· 30.7K ·\nbuilding software is a team sport\nwe believe Workstream"
+ },
+ {
+  "id": 877,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 2,
+  "reason": "Political news about Turkey F-35 jets",
+  "text": "BREAKING: Trump to Erdogan on Türkiye’s F-35s:\nYou fully qualify for the F-35 and F-16 jets.\nI spoke last night with one"
+ },
+ {
+  "id": 1064,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Celebrity family news, no mascot or ticker",
+  "text": "Chase Chrisley Shares First Glimpse of Newborn Baby He Welcomed with Wife Sarah: ‘My Whole Heart’ https://people.com/cha"
+ },
+ {
+  "id": 3267,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Merch link with a cute-ish reply; weak meme potential",
+  "text": "https://internmerch.com\ninternmerch.com\nintern merch\nOnlyLegends🫆\n@LegendNotDegen\n· 567 ·\n@telegram Cool shirt 😎"
+ },
+ {
+  "id": 5146,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Game jam update; no clear mascot or catchphrase",
+  "text": "Will aim to publish the link for Sumi Washi today for the @opengameio jam, tweaking the final details\nThis is turning in"
+ },
+ {
+  "id": 1010,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Single-word reply that makes no sense alone",
+  "text": "Yep\nPrecious Bull\n@Precious_Bull\n· 180 ·\n@PeterSchiff @natbrunell @Scaramucci 2026? you mean for two weeks? lol"
+ },
+ {
+  "id": 894,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Political USAID censorship drama; no mascot or ticker.",
+  "text": "Censor the censorship…\nMike Benz\n@MikeBenzCyber\n· 1.2M ·\nUSAID operatives want their names censored from the USAID Files"
+ },
+ {
+  "id": 2200,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "AI lab talent-move discourse; no mascot, catchphrase, or ticker.",
+  "text": "Not dunking on Kath at all but the revolving door between OpenAI and Anthropic is probably why both models have the same"
+ },
+ {
+  "id": 2103,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 2,
+  "reason": "Plain exchange volume data report; generic news.",
+  "text": "November 2026 Exchange Spot Volume Report: total\n$532\n.9 billion, MoM decreased 14.5%\nAccording to WuBlockchain data, sp"
+ },
+ {
+  "id": 3134,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 21,
+  "reason": "Short 'Riskmaxxing' catchphrase, but weak humor and no mascot.",
+  "text": "Samad\n@SamadMajid\n6\nRiskmaxxing my way to the top."
+ },
+ {
+  "id": 3446,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 7,
+  "reason": "Technical privacy-tool question with an eyes emoji; no hook.",
+  "text": "Lefteris Karapetsas\n@LefterisJP\n73.5K\nPrivacy pools in rotki? 🤔\n(yes I know about the vulnerability - but rotki is about"
+ },
+ {
+  "id": 176,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Technical blockchain verification announcement; not meme material.",
+  "text": "Artem Chystiakov\n@Arvolear\n3.1K\nNow confirmed: Simplicity can verify Groth16 proofs over BLS12-381, fully onchain. ~177k"
+ },
+ {
+  "id": 173,
+  "decision": "drop:triage",
+  "copies": 6,
+  "runner": true,
+  "new_score": 5,
+  "reason": "Partisan European politics about banknotes and surveillance.",
+  "text": "Et comment faire pour que les Européens n’aiment plus leurs billets ?\nSurtout, ne pas y représenter les génies qui ont f"
+ },
+ {
+  "id": 1212,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 27,
+  "reason": "Absurd degen ruin meme ($6.64 left), but it's price talk.",
+  "text": "🚨 UPDATE: James Wynn, who once had $87M in profits on Hyperliquid, now sits on $22.09M in losses with just $6.64 left in"
+ },
+ {
+  "id": 2034,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Financial promo about exchanges and perps; no mascot or meme hook",
+  "text": "Ponzi Trader\n@buyerofponzi\n76.2K\nI have been all in on $INK\nDid 95% of my onchain perps volume at @nadoHQ\nDid 100% of my"
+ },
+ {
+  "id": 1136,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 24,
+  "reason": "Short quip, funny-ish, but only makes sense with the quoted post",
+  "text": "Yes, im sure.\nGordon 🐂\n@GordonGekko\n· 848.2K ·\n@clavicular @elonmusk @petersellis Are you sure it isn't Looksmaxxing?"
+ },
+ {
+  "id": 870,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Drift project fallout and serial-entrepreneur criticism; scam-adjacent drama",
+  "text": "I doubt she made much from Drift personally given lockups etc\n@grok what's the Drift timeline? (when it started, first r"
+ },
+ {
+  "id": 2826,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 36,
+  "reason": "Cute husky video; possible mascot, but no catchphrase or ticker hook",
+  "text": "Cold morning at Active Paws Siberians\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 2515,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Impersonation complaint; incomprehensible without the original post",
+  "text": "thanks for resharing! block and report that fake account!\nBull Gator\n@WhitmoreAC\n· 1.7K ·\nThis IS NOT the real Phil Kwok"
+ },
+ {
+  "id": 1483,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 7,
+  "reason": "Financial news about Buffett's will; generic and no meme angle",
+  "text": "Buffett's Will Revealed... And CNBC's Becky Quick Is In It https://www.zerohedge.com/personal-finance/bu...auto-1136396\n"
+ },
+ {
+  "id": 1930,
+  "decision": "skip:below-min",
+  "copies": 1,
+  "runner": false,
+  "new_score": 16,
+  "reason": "Mildly absurd AI-staffing news, but plain news with no mascot",
+  "text": "Larry Flynt’s Hustler Club in Las Vegas is adding artificial intelligence to its lineup, with new A.I. employees set to "
+ },
+ {
+  "id": 2915,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Partisan political content about a sensitive crime-policy issue",
+  "text": "Tommy Robinson 🇬🇧\n@TRobinsonNewEra\n2.1M\nIt's now been revealed that the Met Police are now investigating a possible 9,00"
+ },
+ {
+  "id": 1506,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Scam-style token listing post with no mascot or humor",
+  "text": "BaseFriend on Base (0xA43F4a…599924B5Db07): $27.5K mcap, $0 24h vol, 1 trade and $0.03 volume all time. Holders I can't "
+ },
+ {
+  "id": 1572,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Political government announcement; no mascot, catchphrase, or ticker",
+  "text": "I wasn’t sure if this was a typo lmao\nCSPAN\n@cspan\n· 2.1M ·\n.@GovKathyHochul (D-NY) announces $350 dollar investment in "
+ },
+ {
+  "id": 412,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Partisan product complaint reply; no visual or meme hook",
+  "text": "I do not. And I know many people who like the update a lot.\nLuis\n@LuisSilva143345\n· 71 ·\n@mark_k @OpenAI Mark, do you ha"
+ },
+ {
+  "id": 979,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Celebrity news story with no meme-coin visual or mascot",
+  "text": "Disabled Pride and Prejudice actress posts scathing response after Megyn Kelly called her 'stump' incredibly 'distractin"
+ },
+ {
+  "id": 3191,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Government defense solicitation; plain announcement, no narrative",
+  "text": "Department of War Innovation Unit\n@DIU_x\n40.9K\nWe're seeking the next cohort of promising capabilities through our Class"
+ },
+ {
+  "id": 3108,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 42,
+  "reason": "Absurd bet-style joke with a catchy hook, but no mascot",
+  "text": "time to take steroids\n۟\n@MINHxDYNASTY\n· 104.1K ·\nif i dont bench 315 lbs by the end of 2027, i will send someone who lik"
+ },
+ {
+  "id": 2026,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 38,
+  "reason": "Quirky AI prompt meme, but tied to tech community, not a token",
+  "text": "Try this ambition prompt (works super well):\n\"Be as ambitious as John Carmack on meth, with Jeff Dean beside him making "
+ },
+ {
+  "id": 882,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Plain product announcement about DEX volume filtering",
+  "text": "Inflated DEX volume makes it hard to tell where real trading activity happens.\nSolscan now filters out detected wash tra"
+ },
+ {
+  "id": 1461,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 35,
+  "reason": "Absurd IKEA marathon joke, but no mascot or ticker.",
+  "text": "🇬🇧 Running a marathon is 26.2 miles of grueling conditions… unless you’re inside an IKEA!\n34 laps, rest breaks in faux l"
+ },
+ {
+  "id": 909,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Political news about Trump and Aliyev, partisan drama.",
+  "text": "RT Intl\n@RT_on_X\n21.1K\nTrump credits himself with Azerbaijan's Aliyev and Armenia's Pashinyan becoming 'FRIENDS'\n'And no"
+ },
+ {
+  "id": 2070,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Reply without context; 'rise up' means nothing alone.",
+  "text": "rise up!\n𝐑𝐨𝐛𝐢𝐧. M\n@RobinMillionZ\n· 1.1K ·\n@kwok_phil I rather let ppl run around me so I don’t get tired 🥴😂😂😂"
+ },
+ {
+  "id": 2582,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Relatable workplace joke, but KARŌSHI is a death reference.",
+  "text": "When they say \"we're a family here\"\nKARŌSHI, February 5\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 2531,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Developer chatter about Claude; no mascot or token.",
+  "text": "i got it out here making clothing and shit\nSethDavis.tsx\n@sethdavis512\n· 403 ·\n@kenwheeler Agreed. Claude designed and w"
+ },
+ {
+  "id": 67,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Plain political trade-talks news headline.",
+  "text": "CARNEY SAYS HE AND LULA HAVE AGREED TO SPEED UP TRADE TALKS"
+ },
+ {
+  "id": 2057,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Product promo for Zite automations; plain announcement.",
+  "text": "Not everything needs an AI agent. Knowing when to use code and when to use AI is what makes automation truly powerful.\nD"
+ },
+ {
+  "id": 2680,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Financial news about Chainlink and NYSE data feeds.",
+  "text": "NYSE Real-Time Quote and Trade Data Goes Live Onchain via Chainlink, Covering $30T+ in US Stocks and ETFs.\nChainlink say"
+ },
+ {
+  "id": 1480,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Saros actor quote; no mascot, catchphrase, or ticker.",
+  "text": "fairs\nScreenTime\n@screentime\n· 829K ·\nSaros star Rahul Kohli says he may never act in another video game because he does"
+ },
+ {
+  "id": 2645,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Routine F1 personnel news; no meme potential.",
+  "text": "Gianpiero ‘GP’ Lambiase has today departed Red Bull Racing after over a decade with the team, and as Max Verstappen’s ra"
+ },
+ {
+  "id": 433,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "War prisoner-swap news; tragedy-adjacent, not meme material.",
+  "text": "500 UKRAINIANS RETURNED HOME IN FIRST STAGE OF LARGEST WARTIME SWAP WITH RUSSIA, ZELENSKIY SAYS"
+ },
+ {
+  "id": 2704,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Unintelligible reply asking which AI model made it.",
+  "text": "Kling 4.5\nConquer Kang\n@conquer_ka17846\n· 1 ·\n@mark_k 这是什么模型生成的"
+ },
+ {
+  "id": 558,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Long Chinese essay on TapeOut; no mascot or ticker.",
+  "text": "bonton 让 TapeOut 给所有人更多可能！\nbonton ./\n@lesslyrain7d\n· 1.7K ·\n我想给小孩哥四个月前发的那条推，续上第四条。\n8 月 15 日，@Blonskr 发布 TapeOut。介绍完与非门、晶"
+ },
+ {
+  "id": 1675,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Avengers reaction video promo; generic media content.",
+  "text": "from @RobbieBarstool & @TheClemReport\nBarstool Sports\n@barstoolsports\n· 6.9M ·\nSpoiler Free Avengers Doomsday Instant Re"
+ },
+ {
+  "id": 2882,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Football glossary video promo; generic and sports-specific.",
+  "text": "Watch Now: https://www.youtube.com/watch?v=fXs5k5sEaXo\nYouTube\nGruden Explains FACTOR GRADE | Gruden’s Glossary\nBarstool"
+ },
+ {
+  "id": 3013,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Bank travel-budget tips; plain financial advice announcement.",
+  "text": "Fim de ano já chegou e as férias e pequenas viagens já começam a acontecer, um minuto de atenção com seu dinheiro para v"
+ },
+ {
+  "id": 893,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Celebrity hairstylist tip; no mascot, no meme hook",
+  "text": "Rylee Arnold’s ‘DWTS’ hairstylist shared her secret to the perfect updo https://trib.al/DPyWADV\ntrib.al\nhttps://trib.al/"
+ },
+ {
+  "id": 2055,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Political-style reply argument; no standalone meaning",
+  "text": "yea\nHeather ‘Jenn Fir’ Jones 🌲📐\n@jnnfir\n· 10.8K ·\n@beaverd @stepfanie So what should she have done to prove her superior"
+ },
+ {
+  "id": 818,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Geopolitical jet-sales news; partisan and not meme-able",
+  "text": "BREAKING: Trump to Erdogan:\nYour F-35s are all set to go.\nYour F-16s are all set to go.\nThey are the best planes.\n0:00\n/"
+ },
+ {
+  "id": 5166,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Product ad with giveaway; promotional and tied to a brand",
+  "text": "Wow 👀\nIt definitely makes you want to give it a try.\nVlad Dubchak\n@vladdubchak_x\n· 1.9K ·\nFuck Higgsfield and fuck subsc"
+ },
+ {
+  "id": 2620,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Funny 'no 2nd best country' joke; reply lacks standalone context",
+  "text": "🤣\nTimStone\n@TimStone84\n· 2.7K ·\n@thealepalombo Of course the united states of\nkidding\nUnited Arab Emirates\n#thereisno2nd"
+ },
+ {
+  "id": 1440,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "War and prisoner-swap news; tragedy-adjacent, not a narrative",
+  "text": "BREAKING: Volodymyr Zelenskyy has confirmed 500 Ukrainian \"defenders\" have been released by Russia in the \"first stage\" "
+ },
+ {
+  "id": 441,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Apple AI product news with stock ticker; plain reporting",
+  "text": "Apple (\n$AAPL\n) CEO John Ternus (\n@johnternus\n) offered a personal example of how he uses Siri as he defended the compan"
+ },
+ {
+  "id": 2913,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Wallet feature announcement; plain product update, no mascot",
+  "text": "NEW: @CoinbaseWallet now supports limit orders for @Solana tokens, letting users set a target price and expiry instead o"
+ },
+ {
+  "id": 1705,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 62,
+  "reason": "Dogecoin logo birthmark joke; absurd, mascot-like, repostable",
+  "text": "Happy Birthday King ❤️\n𝐓𝐎𝐏 𝐃𝐎𝐆𝐄\n@TOPDOGE007\n· 127.6K ·\nIt’s my birthday today!\nI was born with a Dogecoin logo on my bac"
+ },
+ {
+  "id": 1999,
+  "decision": "drop:triage",
+  "copies": 5,
+  "runner": true,
+  "new_score": 6,
+  "reason": "Long singularity essay; no mascot, catchphrase, or ticker",
+  "text": "Eloff\n@eloffd\n23.2K\nFascinating read. I do think this is where we’re headed.\nBrivael Le Pogam\n@brivael\n· 276.3K ·\n1 day "
+ },
+ {
+  "id": 3382,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Generic TV ratings news; plain announcement",
+  "text": "Skydance TV draws more viewers in October, surpassing YouTube https://www.latimes.com/entertainment-arts/bu...sing-youtu"
+ },
+ {
+  "id": 2991,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Vague reply with no context; meaningless alone",
+  "text": "i recommend it!\nCoolious.ETH (Pablo Antonio)\n@cooliouseth\n· 1.8K ·\n@PostingOften @dom_kwok"
+ },
+ {
+  "id": 3055,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Nuclear energy policy commentary; no meme hook",
+  "text": "Matt Loszak | Aalo Atomics\n@MattLoszak\n28.7K\nTheir ears must have been burning!\nLove to see France building six new reac"
+ },
+ {
+  "id": 2922,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 58,
+  "reason": "Wolf pup sleeping on sister; cute, visual, very shareable",
+  "text": "A Mexican wolf pup uses the body of its older sister, who is on babysitting duty, as a bed, and sleeps soundly.\n[ 📹 Wolf"
+ },
+ {
+  "id": 723,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Corporate financing news with a typo joke; no mascot",
+  "text": "\"committed equity facility\" doesn't have an \"h\"\nJesse Myers\n@Croesus_BTC\n· 102.4K ·\nSuperplanet has entered into a $210m"
+ },
+ {
+  "id": 773,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Political-legal news about a monument; partisan drama",
+  "text": "The Justice Department is challenging a judge's order that blocked the 250-foot monument near Arlington National Cemeter"
+ },
+ {
+  "id": 593,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Generic sports ranking article, no mascot or ticker.",
+  "text": "From @TheAthletic: We ranked every NFL team from first to worst, with a new-look top 5. Plus, we looked at the worst-cas"
+ },
+ {
+  "id": 172,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Pump Research reply about TON memecoin; no clear mascot or ticker.",
+  "text": "🫡\nPump Research\n@pumpresearch\n· 5.2K ·\nJust realized the TON memecoin lead follows me @JakeGagain\nProud of this one. Tha"
+ },
+ {
+  "id": 3246,
+  "decision": "drop:triage",
+  "copies": 7,
+  "runner": true,
+  "new_score": 8,
+  "reason": "Plain greeting reply; makes no sense alone.",
+  "text": "wassup\nIamveektoria ⟡ 🙂‍↔️\n@iamveektoria_\n· 41.4K ·\nWhat’s good Gemini"
+ },
+ {
+  "id": 2475,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 10,
+  "reason": "Vague physics hype clip; no mascot, catchphrase, or ticker.",
+  "text": "it's coming\n0:00\n/ 0:00\n1x\nCrop\nMatter as Machine\n@matterasmachine\n· 11.4K ·\n1 day ago\nPhysics is about to be destroyed."
+ },
+ {
+  "id": 5010,
+  "decision": "shadow:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 14,
+  "reason": "Odd VC joke with a single word; weak but mildly absurd.",
+  "text": "Has any VC firm done\nPeptides\nas their firm holiday present yet?"
+ },
+ {
+  "id": 2691,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Nordic superiority banter; political-adjacent and lacks a clear hook.",
+  "text": "I’m not going to argue against the Nordic, Nordic :)\nNordic Superiority\n@nordicsuperior\n· 276 ·\n@thealepalombo gotta be "
+ },
+ {
+  "id": 677,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 16,
+  "reason": "Pump.fun volume complaint; price and industry talk, not a narrative.",
+  "text": "we’re just here to grow the industry\nMG\n@wayofhustle\n· 4.7K ·\nwhenever your favorite KOLs are saying \"pumpfun is winning"
+ },
+ {
+  "id": 2535,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 2,
+  "reason": "Crime news involving a child; tragedy, low for memecoins.",
+  "text": "Ex-tech boss tried to kidnap California girl, 2, attacked her dad in wild scene: cops https://trib.al/6GJEXIP\ntrib.al\nht"
+ },
+ {
+  "id": 2489,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Halving milestone is factual news; no mascot or meme hook.",
+  "text": "One year ago today, Bittensor’s first halving cut TAO issuance from 7,200 to 3,600 a day.\nThere will only ever be 21 mil"
+ },
+ {
+  "id": 3211,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Reply about AI bot emulators; no meme or ticker hook.",
+  "text": "Use Android emulators and have AI control them is my first thought.\nj\n@themostrealjoe\n· 477 ·\n@TheCryptoDog can it help "
+ },
+ {
+  "id": 2696,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Long Hong Kong labor-economics essay; not meme material.",
+  "text": "昨天我在香港坚尼地城做了一个小时按摩，四百多港币，折人民币三百多，手法还很好。我当时就想不通：香港地租这么贵，还是当街店铺，师傅工资也比内地高，凭什么比北京便宜？餐厅明明是香港贵。\n后来我算了一笔账，发现关键不在工资，在一钟的钱怎么分。\n香"
+ },
+ {
+  "id": 3478,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Exchange yield promotion; plain product announcement.",
+  "text": "Earn up to 3.5% APY* on EURC. Variable rewards, paid in EURC."
+ },
+ {
+  "id": 712,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Stock tokenization volume data; no mascot or catchphrase.",
+  "text": "DATA: @Backpack's tokenized SpaceX stock, $SPCX, has passed $3.5B in trading volume on Solana since the company went pub"
+ },
+ {
+  "id": 2302,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 15,
+  "reason": "Product ad for AI tool plugin; promotional, not meme.",
+  "text": "Spiral\n@spiraldotai\n6.2K\nClaude: \"That's beyond what I can do\" 🤷\nClaude + Spiral: \"Done\" ✅\nSpiral․ai gives Claude 5,000+"
+ },
+ {
+  "id": 2301,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Stock list with price-performance talk; not meme.",
+  "text": "Here is every stock that has currently more than DOUBLED so far in 2026\nModerna $MRNA\nSandisk $SNDK\nMicron $MU\n$DELL\nPal"
+ },
+ {
+  "id": 607,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Partisan political news headline; excluded category.",
+  "text": "DNC Chair Ken Martin: “I Absolutely Will Be Furious” if 2028 Debate Stage Is All Straight White Men — CNN"
+ },
+ {
+  "id": 138,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Technical security report; no mascot, meme, or ticker.",
+  "text": "Ledger OS\nRandom Number Generation Bias Identified as Root Cause of Signature Vulnerability Affecting Bitcoin Taproot an"
+ },
+ {
+  "id": 111,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Political health-system reply; no meme or ticker potential.",
+  "text": "Ha oui la santé US est bien meilleure pour mon cas\nHa yes US health is much better for my case\nFrédéric Lamarche\n@Frdric"
+ },
+ {
+  "id": 2932,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 6,
+  "reason": "Product launch announcement for Google's Lyria model.",
+  "text": "GOOGLE 🔥: Lyria 4 music model is now available on APIs, Google AI Studio, and Google Flow Music.\nNew features 👀\n- Lyria "
+ },
+ {
+  "id": 2668,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 22,
+  "reason": "Clanker launchpad promo; price talk, though CLANK INU has a dog mascot.",
+  "text": "Clanker is the launchpad, not a memecoin. The dog is CLANK INU (CLANK) on Base: $529.7K mcap, +206.8% 24h, 766 holders, "
+ },
+ {
+  "id": 497,
+  "decision": "drop:triage",
+  "copies": 8,
+  "runner": false,
+  "new_score": 2,
+  "reason": "Corporate news about resignation and indictment; not meme material.",
+  "text": "Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment https://reut.rs/4D22ULf\nreut.rs\nChinese"
+ },
+ {
+  "id": 2230,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Interview promo about tokenized stocks; plain announcement.",
+  "text": "Full interview with TheStreet Roundtable, recorded at Breakpoint in London:\nhttps://www.thestreet.com/crypto/innovation/"
+ },
+ {
+  "id": 649,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 8,
+  "reason": "Buffett estate news; generic news, no meme hook.",
+  "text": "Warren Buffett left behind $28m for his trusted employees - including favorite journalists and bridge player https://tri"
+ },
+ {
+  "id": 3154,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Police struggle report; generic news, no mascot or catchphrase.",
+  "text": "2 New York COPS FAIL to GET MAN UNDER CONTROL despite LENGTHY STRUGGLE\nCrowd watches as officers repeatedly attempt to R"
+ },
+ {
+  "id": 876,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Vague reply, no mascot, catchphrase, or ticker.",
+  "text": "Also yes\nBruno Skvorc\n@bitfalls\n· 31.7K ·\n@levelsio Not nvidia?"
+ },
+ {
+  "id": 933,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Generic market news headline.",
+  "text": "US TREASURIES EDGE UP AS AMERICAN STOCKS GIVE BACK THEIR GAINS"
+ },
+ {
+  "id": 3099,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Scam-related corporate news, no meme hook.",
+  "text": "StubHub has quietly changed its terms of service to make it more difficult for customers to dispute the company’s polici"
+ },
+ {
+  "id": 1108,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 5,
+  "reason": "Earthquake relief propaganda; tragedy-adjacent, no meme.",
+  "text": "PLA Western Theater Command brings warmth to #Gansu quake-hit residents\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 940,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 28,
+  "reason": "Sunrise and backpack emojis; cute but context-dependent.",
+  "text": "🌅🎒\nHarold 🇩🇴\n@harold_\n· 1.5K ·\n@sunrise @solana @Backpack 🌅🎒"
+ },
+ {
+  "id": 1269,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 2,
+  "reason": "Plane collision news with injuries; tragedy-adjacent.",
+  "text": "A collision on the tarmac at John F. Kennedy International Airport is the latest in a string of aviation safety incident"
+ },
+ {
+  "id": 2131,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Political diplomacy news, partisan content.",
+  "text": "RT Intl\n@RT_on_X\n21.1K\n‘I’m thrilled to announce that Kazakhstan, Uzbekistan and Turkey are JOINING the United States, A"
+ },
+ {
+  "id": 5153,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 9,
+  "reason": "Crypto price talk about Zcash; no mascot or ticker.",
+  "text": "😭\nClemente\n@clementetv_\n· 72.6K ·\nZcash down 70% since this video btw\nNick O’Neill\n@chooserich\n· 284.5K ·\n3 months ago\nZ"
+ },
+ {
+  "id": 2457,
+  "decision": "skip:below-min",
+  "copies": 0,
+  "runner": false,
+  "new_score": 52,
+  "reason": "Absurd news-parody anchor with a quotable catchphrase; no clear ticker",
+  "text": "Good evening, I'm Aletheia, and this is AIHN Nightly. Our top story: sources are confirming a significant uptick in indi"
+ },
+ {
+  "id": 1413,
+  "decision": "drop:triage",
+  "copies": 1,
+  "runner": false,
+  "new_score": 5,
+  "reason": "War POW homecoming news; tragedy-adjacent, not meme material",
+  "text": "RTRussia\n@RT_Russia_\n30.8K\nRussian soldier held in captivity for 20 months still can't believe he's finally going home\n'"
+ },
+ {
+  "id": 1138,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Regional Indian election-issue news; partisan and generic",
+  "text": "‘Jobs For Goans First’: GFP’s Vijai Sardesai Turns Industrial Employment Into Poll Issue: @mayuganapatye reports:https:/"
+ },
+ {
+  "id": 2284,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 15,
+  "reason": "Context-free video repost; reads as nonsense alone",
+  "text": "«Wrong calculations»\n0:00\n/ 0:00\n1x\nCrop"
+ },
+ {
+  "id": 3317,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 4,
+  "reason": "Restaurant closing announcement; generic local news",
+  "text": "Swanky California bistro reveals closing date after 14-year run https://trib.al/ogzIuWm\ntrib.al\nhttps://trib.al/ogzIuWm"
+ },
+ {
+  "id": 2993,
+  "decision": "drop:triage",
+  "copies": 2,
+  "runner": false,
+  "new_score": 18,
+  "reason": "Turtle persona joke, but slur-laden and depends on the parent post",
+  "text": "he’s just like me except I don’t go outside and I’m not good at tennis and I’m a retarded turtle\nDexerto\n@Dexerto\n· 1.5M"
+ },
+ {
+  "id": 3448,
+  "decision": "drop:triage",
+  "copies": 0,
+  "runner": false,
+  "new_score": 12,
+  "reason": "Harry Potter casting commentary; no mascot or catchphrase",
+  "text": "Harry’s going to be 26 by the time Goblet of Fire rolls around thus rendering the entire tension of not being able to jo"
+ },
+ {
+  "id": 1528,
+  "decision": "drop:triage",
+  "copies": 5,
+  "runner": false,
+  "new_score": 3,
+  "reason": "Philanthropy debate reply; serious discourse, no meme hook",
+  "text": "It’s about buying social status with WASP peers. The WASPs are literally the only people on earth who do this.\nEver seen"
+ }
+]

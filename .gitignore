@@ -1,0 +1,20 @@
+﻿.env
+.venv/
+meme.db*
+__pycache__/
+*.pyc
+llm_cwd/
+
+# never publish: secrets, wallet, data, logs, scraped post images
+backups/
+*.bak
+*.db
+*.db-*
+*.log
+art_out/
+.claude/
+*.key
+*keypair*.json
+id.json
+STOP
+*.csv
